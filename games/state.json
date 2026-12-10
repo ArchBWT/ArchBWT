@@ -1,14 +1,14 @@
 {
   "match_id": 1,
   "hand_id": 6,
-  "turn_id": 1,
-  "move_seq": 22,
+  "turn_id": 2,
+  "move_seq": 23,
   "status": "playing",
-  "street": "flop",
+  "street": "turn",
   "button": "bot",
-  "player_stack": 500,
-  "bot_stack": 1460,
-  "pot": 40,
+  "player_stack": 460,
+  "bot_stack": 1420,
+  "pot": 120,
   "player_bet": 0,
   "bot_bet": 0,
   "street_raises": 0,
@@ -22,14 +22,15 @@
   "board": [
     "Jc",
     "8d",
-    "Ac"
+    "Ac",
+    "7c"
   ],
   "dealer_cards_revealed": null,
   "fair_commit": "bf5cc085e1d2db6ac6de2dc4681895a50111f023f9b099ecbf60b75f5679c0fd",
   "fair_salt_revealed": null,
-  "secret_blob": "p5YpwpUSoYhuC8XE37fflRyfjo29kws6U1VA5fianj5ysXff3Laxx+xwrE3CS2jImiSsbzWdO6rrG/vz4o9VapaHLWWaYg0sWja8zWODuXWXoogR46UF+pnA1pIKviZvBA7w44juDW1dEsnoCGK2dA8ci0N/WRf7zoj81L0wy7VeHAcywkVHQUVMMpG+YXtjUlioUgkwdk7caBaeAIz1Kkzhe876mwxs9gDv2mFao0B0b+hyjjxun6D7ksKzBMzu743kJONzzBZExr2UQf3yh5VHx92x/zBQh2bwUdrfTlzADSUoDV5ePmsh9Ncl9gyi3czg9a4VnpJ6jhxwD7XyNbZEMmYA7z9KB1OXCNTDGPv/hQI6ivAZUa6xVcCJ//nvnwXiPrmU9Cvmkx8vNLE+U4lfB3PrsKiP1Y74E+cHv5yDouZPZWxXhsCKOBgTSkZsuCtrp60ybEd8rQU6rLzwzg==",
+  "secret_blob": "/uUlYG6XxLfmKgr4iC9DkDyWVkUp2x1XGyJglACK5wEUCBu2ayV+4nXiaRR57qLcNweaDZ+Ux0pf/AlS2ZEgg9x8JUjyUiMPxsHLQeH8Xv2JUNyL8mwzIxptGKnnB3PstFA/ZMsfpGmFS5FqAcUWpKbANRfUnIh7WuKwocFWJSbbuWMapjNjzniSNHv1iTDz1h6v+C3CPl/EWg8NORg4mfCZIYp/DmCMr4d9Xoq3aAvuoaQuP2Yct6HUcSpb8ziGbGbOzHyZxjZ0u3w/1yYs3YJWRqnLKKt6qt/geptCaz31P/EiUqquBjAlhU1iG7Pvw9zgsfiJBw3t9KEeZSc8Fr7LZFTWfcFa2m2biI/H97hfb4h7xonrMmXnKDZgDyhH9HdMXZL+QYV1MGxEyj7qdazFQ0ehVn34FlzbpnTrxCNKwkZp3qtxhm8mIajyFk0XRzYEVCyO2arxsMs=",
   "last_result": null,
-  "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 10",
+  "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 40",
   "hand_log": [
     {
       "time": "2026-12-10 03:41 UTC",
@@ -61,6 +62,30 @@
       "actor_type": "system",
       "street": "flop",
       "text": "\u0424\u043b\u043e\u043f: Jc 8d Ac.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 14:56 UTC",
+      "actor": "ArchBWT",
+      "actor_type": "player",
+      "street": "flop",
+      "text": "\u043f\u043e\u0441\u0442\u0430\u0432\u0438\u043b 40.",
+      "issue_number": 24
+    },
+    {
+      "time": "2026-12-10 14:56 UTC",
+      "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
+      "actor_type": "bot",
+      "street": "flop",
+      "text": "\u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 40.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 14:56 UTC",
+      "actor": "\u0422\u0451\u0440\u043d",
+      "actor_type": "system",
+      "street": "turn",
+      "text": "\u0422\u0451\u0440\u043d: 7c.",
       "issue_number": null
     }
   ]
