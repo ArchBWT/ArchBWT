@@ -1,18 +1,18 @@
 {
   "match_id": 1,
   "hand_id": 4,
-  "turn_id": 1,
-  "move_seq": 17,
-  "status": "playing",
-  "street": "flop",
+  "turn_id": 2,
+  "move_seq": 18,
+  "status": "hand_over",
+  "street": "showdown",
   "button": "bot",
-  "player_stack": 1240,
-  "bot_stack": 720,
-  "pot": 40,
-  "player_bet": 0,
-  "bot_bet": 0,
-  "street_raises": 0,
-  "min_raise": 20,
+  "player_stack": 520,
+  "bot_stack": 1480,
+  "pot": 1480,
+  "player_bet": 720,
+  "bot_bet": 720,
+  "street_raises": 1,
+  "min_raise": 1240,
   "bb_option_pending": false,
   "street_first_checked": false,
   "player_cards": [
@@ -22,14 +22,25 @@
   "board": [
     "7s",
     "Kc",
-    "8s"
+    "8s",
+    "3d",
+    "2h"
   ],
-  "dealer_cards_revealed": null,
+  "dealer_cards_revealed": [
+    "Qs",
+    "7h"
+  ],
   "fair_commit": "9e73330e096cc64c000dacbe52708c6f89dbb469b7d262effa7bb64f8d2ca53b",
-  "fair_salt_revealed": null,
-  "secret_blob": "r5I4IyoX9cGXlwAsUHT5AadG4JYijRKj1W1h6A+tCPMHkb2QrLgUBKvzBCSdQooxUnlVfdoRrltb8RmeWtXXoFBDBB+EDpFPmnQzg+Qtm1jxNVllQATD1872ZTPUefaWCTcEnIc8rm/4/phsiqlLPU9kVQ6wbemd32nXbeU8frzlo5bgbbHlaHX/ErAnCkwq/kwxXRZobndqEhCv84Xbd7ie48IhoE4p6UYGTVnvx2y4h4f0kMK5fnM0JGSaQbvoXL3CVwnfGwKOSU46sxf/ckXeAg+FKk+ibKXLqtUGg2knyaT2DEJJMD5cP8PaIYIcPZ2MP5xRuoKt3ate0yXs1oih+YRCaRQucPiJKBfPlREp9IeszBzrL8UaQsqttDOLSW5PeG14uE5N2zoLAD1gDfRdwwfctjGjssxMJeiDMpRVUSHaTWYsxdO2DATWioghQUzkAMdy84WdwEKH55hjLg==",
-  "last_result": null,
-  "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 10",
+  "fair_salt_revealed": "0b0eb5cfa7c79cca7b8a6932554b917a",
+  "secret_blob": "ZodKYR133jLyhwlLUudk73ddoTPwhwdRRLTN564njhbQRhnVJBSm1abdN79068zepOo6vODh7tPhQJpbjJgYW9S92XRCV6Nn2Zejl/xYTJrnaK/ii2/y5zyM1+AOupjwwt2flU0Gp9hwRgXyRwITJ1AiAWRbOloYNgkikP2b0r75SM1ltE2fh6Gk3MCAoeUXHkAEvdOwHLTuDlxHJjr601qzZh06t4m0Fykbe+05e7wx1835M2DcZ110kIEqlZGVhvKj2f+62H8MRO18E402Xi+8lL+XVR2q/1K0VbkHHhkqK+/d+/iX9F3brQY1f1peZN9vqNskD3zluv8Z7Pyf/q280dLe02U10vjWZu32nZE6rvOFBbxw62SoEsb7wSCMVYM6nEk5bryN0DxTR4olQrJMdMm0BMFjcvuVY+Jfp/zI/EwmzWp/akE7lT3vqDG72GkGasGr",
+  "last_result": {
+    "winner": "bot",
+    "amount": 1480,
+    "reason": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u043f\u043e\u0431\u0435\u0434\u0438\u043b: \u041f\u0430\u0440\u0430 \u0441\u0435\u043c\u0451\u0440\u043e\u043a \u043f\u0440\u043e\u0442\u0438\u0432 \u041f\u0430\u0440\u0430 \u0434\u0432\u043e\u0435\u043a",
+    "player_hand_name": "\u041f\u0430\u0440\u0430 \u0434\u0432\u043e\u0435\u043a",
+    "bot_hand_name": "\u041f\u0430\u0440\u0430 \u0441\u0435\u043c\u0451\u0440\u043e\u043a"
+  },
+  "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b \u043e\u043b\u043b-\u0438\u043d (720)",
   "hand_log": [
     {
       "time": "2026-12-10 03:20 UTC",
@@ -61,6 +72,38 @@
       "actor_type": "system",
       "street": "flop",
       "text": "\u0424\u043b\u043e\u043f: 7s Kc 8s.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:38 UTC",
+      "actor": "FreedomCrue",
+      "actor_type": "player",
+      "street": "flop",
+      "text": "\u043f\u043e\u0448\u0451\u043b \u0432 \u043e\u043b\u043b-\u0438\u043d (1240).",
+      "issue_number": 19
+    },
+    {
+      "time": "2026-12-10 03:38 UTC",
+      "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
+      "actor_type": "bot",
+      "street": "flop",
+      "text": "\u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b \u043e\u043b\u043b-\u0438\u043d (720).",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:38 UTC",
+      "actor": "\u0411\u043e\u0440\u0434",
+      "actor_type": "system",
+      "street": "flop",
+      "text": "\u041e\u043b\u043b-\u0438\u043d \u0432\u0441\u043a\u0440\u044b\u0442\u0438\u0435: 7s Kc 8s 3d 2h.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:38 UTC",
+      "actor": "\u0428\u043e\u0443\u0434\u0430\u0443\u043d",
+      "actor_type": "system",
+      "street": "showdown",
+      "text": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u043f\u043e\u0431\u0435\u0434\u0438\u043b: \u041f\u0430\u0440\u0430 \u0441\u0435\u043c\u0451\u0440\u043e\u043a \u043f\u0440\u043e\u0442\u0438\u0432 \u041f\u0430\u0440\u0430 \u0434\u0432\u043e\u0435\u043a (\u0431\u0430\u043d\u043a: 1480).",
       "issue_number": null
     }
   ]
