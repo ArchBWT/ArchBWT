@@ -1,29 +1,33 @@
 {
   "match_id": 1,
   "hand_id": 4,
-  "turn_id": 0,
-  "move_seq": 16,
+  "turn_id": 1,
+  "move_seq": 17,
   "status": "playing",
-  "street": "preflop",
+  "street": "flop",
   "button": "bot",
   "player_stack": 1240,
   "bot_stack": 720,
   "pot": 40,
-  "player_bet": 20,
-  "bot_bet": 20,
+  "player_bet": 0,
+  "bot_bet": 0,
   "street_raises": 0,
   "min_raise": 20,
-  "bb_option_pending": true,
+  "bb_option_pending": false,
   "street_first_checked": false,
   "player_cards": [
     "2c",
     "Ah"
   ],
-  "board": [],
+  "board": [
+    "7s",
+    "Kc",
+    "8s"
+  ],
   "dealer_cards_revealed": null,
   "fair_commit": "9e73330e096cc64c000dacbe52708c6f89dbb469b7d262effa7bb64f8d2ca53b",
   "fair_salt_revealed": null,
-  "secret_blob": "s3+0c1H4/wS1kpX7d7NsRhV3V0kdF+nolz5+luCcGA3+083amSeiqWal07vzdghSFNVRZpbkuN/epRe2dNWXUDQOLzHJd6mzlnMhVqVmnPzjxsBRVshLp6v6OsHoEYR71NjuxeSf7mfww+w0k8mftJzn0KkJnl6VCnZ6pdvwtlncAEFkPOFnQDQl0DCM1qzjRjEWloi0VHT4+d7zNdm1Yx7VJyCHafdI+AAKHZcO6B7BUQ2Wvyk6EskYbCFAOauNW4Vyz8uCOQEWMbbisN2dx3z03H9OZ3co/G1WKLFCNKUXs2L4cdTCC2HlcZPQaFxFePAuG8QLdy1csV7Vxh7Y/nVg9F9aMvqgvakw9/jNCp1iKKJEaVKIuTKJ44NImORcSElOTQJP/i0JKXYdI3GHo/PkO5K96pxLjIYIYW0srIelH8F8OGtt8OzUAvFFbXfTvx0KGfY2yrc7wNuamm28lvqzcPcoRw4eHUm/3wljFA==",
+  "secret_blob": "r5I4IyoX9cGXlwAsUHT5AadG4JYijRKj1W1h6A+tCPMHkb2QrLgUBKvzBCSdQooxUnlVfdoRrltb8RmeWtXXoFBDBB+EDpFPmnQzg+Qtm1jxNVllQATD1872ZTPUefaWCTcEnIc8rm/4/phsiqlLPU9kVQ6wbemd32nXbeU8frzlo5bgbbHlaHX/ErAnCkwq/kwxXRZobndqEhCv84Xbd7ie48IhoE4p6UYGTVnvx2y4h4f0kMK5fnM0JGSaQbvoXL3CVwnfGwKOSU46sxf/ckXeAg+FKk+ibKXLqtUGg2knyaT2DEJJMD5cP8PaIYIcPZ2MP5xRuoKt3ate0yXs1oih+YRCaRQucPiJKBfPlREp9IeszBzrL8UaQsqttDOLSW5PeG14uE5N2zoLAD1gDfRdwwfctjGjssxMJeiDMpRVUSHaTWYsxdO2DATWioghQUzkAMdy84WdwEKH55hjLg==",
   "last_result": null,
   "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 10",
   "hand_log": [
@@ -41,6 +45,22 @@
       "actor_type": "bot",
       "street": "preflop",
       "text": "\u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 10.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:38 UTC",
+      "actor": "FreedomCrue",
+      "actor_type": "player",
+      "street": "preflop",
+      "text": "\u0441\u043a\u0430\u0437\u0430\u043b \u0447\u0435\u043a.",
+      "issue_number": 18
+    },
+    {
+      "time": "2026-12-10 03:38 UTC",
+      "actor": "\u0424\u043b\u043e\u043f",
+      "actor_type": "system",
+      "street": "flop",
+      "text": "\u0424\u043b\u043e\u043f: 7s Kc 8s.",
       "issue_number": null
     }
   ]

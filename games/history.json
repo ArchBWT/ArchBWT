@@ -52,6 +52,11 @@
       "moves": 15,
       "hands_won": 3,
       "chips_won": 1380
+    },
+    "FreedomCrue": {
+      "moves": 1,
+      "hands_won": 0,
+      "chips_won": 0
     }
   }
 }
