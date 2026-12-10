@@ -1,29 +1,33 @@
 {
   "match_id": 1,
   "hand_id": 2,
-  "turn_id": 0,
-  "move_seq": 6,
+  "turn_id": 1,
+  "move_seq": 7,
   "status": "playing",
-  "street": "preflop",
+  "street": "flop",
   "button": "bot",
   "player_stack": 1020,
   "bot_stack": 940,
   "pot": 40,
-  "player_bet": 20,
-  "bot_bet": 20,
+  "player_bet": 0,
+  "bot_bet": 0,
   "street_raises": 0,
   "min_raise": 20,
-  "bb_option_pending": true,
+  "bb_option_pending": false,
   "street_first_checked": false,
   "player_cards": [
     "Qs",
     "4c"
   ],
-  "board": [],
+  "board": [
+    "Jc",
+    "Qd",
+    "3d"
+  ],
   "dealer_cards_revealed": null,
   "fair_commit": "60d3f6a12e445f3569421da23144d1f6a0649938aa8c2e7a6977d100dabab05b",
   "fair_salt_revealed": null,
-  "secret_blob": "W26ev8sBd4nWZPCG9Ch/DaqdDWbsLfqJ/AVtSlEmNdUbBZ9D8DAEhq3W+LPaYSVse33P8iv8Y/jSwDbpEbduL9Uin3ybREdB0cN0gRc0mx0cSVQR5aMuBiQbIwYupirNtDymTSZA+E9KZqHIG2fQWoC/IX9wHu8cnOKC/V3ygEKp+m8Wcm+1tQFB0cbrHhX6+r2UJP2FIZv/5hAl+SsYbJR/Pmzb5LckysUCtQWsvI5oZqTLwpApCe+H+wNTX5yUxR/qcwiW/R0/f6o2TMg7EcK2eemAvlPcIFcczb4b26fJ2QDJkIln8KvgseEMws8xp9IIyWhyCeZ9LRGKgMhbYgcX12rpeoJgCwf/6c3RrPF8qmNQJixTzJVrqXD2MuH2MYwefq50wonup8fuo6jZ5tDdIQMozfG/9UTrCYEmQ5uQrNPmKy5/8lORGG0vbhmyJPWsSbFa1OjP1jagC9Q/pGXgvTPGiSCD0cQrbn7A9g==",
+  "secret_blob": "7xYkFvtLdnLFW5EEqqU0JFYfL8czsz3hOAjZBI29ewI+QX4f7g6H6hkYmoiVoX2lXtJWMIpVE4OMhqT8fXSqHq8avl2ATv3lQvSsVq5WS4zauvEfW/dI3S1V+j4npzkyM+pQwPYm+RP4GP/JwOiQe90PqkFV35XdQ+/S0TFP15MYFF97UizHxuAzBdlasDnibsNrk0EvmIv4LYZuiTrGhgZx0Uq4naFmG76944Iyygdr9zAMCZ6P6IqgTPB/FiU+Cdy1u7fCOesRKohPdXLZqVHnLr55IQNaJ5U8ZJH9nPIPDNKfRc/Da9rn6ozEKMv4wl3d5FU/OTTXXNpctUE2IhsBrrgoH3DnvvIFERL/ojq72AMjUjAxlwnRjLjhGG++Hqr+li4NEuaEiYk5+CMcw5+CfMF2DpRSfWOkpGpnLcNWMxnflmLjiuupe3WardsZz2YW3NCRmyuJijT6xjUQlQ==",
   "last_result": null,
   "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 10",
   "hand_log": [
@@ -41,6 +45,22 @@
       "actor_type": "bot",
       "street": "preflop",
       "text": "\u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 10.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:12 UTC",
+      "actor": "ArchBWT",
+      "actor_type": "player",
+      "street": "preflop",
+      "text": "\u0441\u043a\u0430\u0437\u0430\u043b \u0447\u0435\u043a.",
+      "issue_number": 8
+    },
+    {
+      "time": "2026-12-10 03:12 UTC",
+      "actor": "\u0424\u043b\u043e\u043f",
+      "actor_type": "system",
+      "street": "flop",
+      "text": "\u0424\u043b\u043e\u043f: Jc Qd 3d.",
       "issue_number": null
     }
   ]
