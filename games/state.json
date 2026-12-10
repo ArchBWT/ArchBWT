@@ -1,14 +1,14 @@
 {
   "match_id": 1,
   "hand_id": 2,
-  "turn_id": 2,
-  "move_seq": 8,
+  "turn_id": 3,
+  "move_seq": 9,
   "status": "playing",
-  "street": "turn",
+  "street": "river",
   "button": "bot",
-  "player_stack": 980,
-  "bot_stack": 900,
-  "pot": 120,
+  "player_stack": 860,
+  "bot_stack": 780,
+  "pot": 360,
   "player_bet": 0,
   "bot_bet": 0,
   "street_raises": 0,
@@ -23,14 +23,15 @@
     "Jc",
     "Qd",
     "3d",
-    "8d"
+    "8d",
+    "5d"
   ],
   "dealer_cards_revealed": null,
   "fair_commit": "60d3f6a12e445f3569421da23144d1f6a0649938aa8c2e7a6977d100dabab05b",
   "fair_salt_revealed": null,
-  "secret_blob": "+1Hdo6XzrOE34Dg6rT+ydbeSwRwDvQyRrepqIYjwZYP4JEZShMap3wavtPdmGzDPlUCMcxsKNc/aGPXov1NGfDa83dhs/A2x+zaehBjDF4NTQRuNjOtUXMsecUFlNbFDx3M1rspUD8UsUDoHNwdrf/vrFzeobtlQIKWsMLxh+RocNq6LAf217YXD+jGgeMul2+1+Xi+O1BO8HgBuBNH11zwQIBj93SMqCTviXCdBVrNd+m0JXv1KX/XmhUsqlanUf6oBSKToJqr13LAxIUh1VibTxhJHhJrsau3cZHNO9VIauLXsU6AbTghv2Jj9Z50vG/bPprpmzBpMsk27s0wtU8RSbPwyh4epqq4xt8I7UqEyvpBuWwza7mO8ikSgtD9GPuAH7d1/xGUUAWRCK6jL6Enkp3KCrDEnpWW11G9ILOczbK4CRbNo/7vYHuDVEfpv7h0HTQPmysjHBRo=",
+  "secret_blob": "/xjiEQQQ8IH/beDclg4uAcGnRT8lDKx509lH5YhbbpXdIRqUFuO4gUT6hi7g73q3mp2jfvgaGc8DG4sDLWmjHIoAK2v7ski0OxhD/J7eOGw+DgQaEjIMxywS1O3iG/bLyL7KHpCM65eOJib/Fr1EG63dTWG8FuA3QENTlkPAK+wl/QXOh7F0KwCG6P6ague8166t99G82nttiZXDZ2k7sn7c+r5wdwcWR11vnnYbDNpeSIOUQmEMxv/VcJir/10rK0YUrS9LeIvizx9h8F56eWrAN1RSQa5vmm7zfX9tDKOl7o98N8Y2qoM29XUxINdVdXplzn33x9Vje65/pXQsD7XBHjSQj/3RrBNT4akQhrAKZrrKwg4nnUjpJ09gdeTk1N8JwH4lgoE3E0sip04rvWfYHkRvRq237qcUJNYvGna0C3TdnfJwnC0dfbc5Fe+P1WtnAf1N",
   "last_result": null,
-  "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 40",
+  "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 120",
   "hand_log": [
     {
       "time": "2026-12-10 03:12 UTC",
@@ -86,6 +87,30 @@
       "actor_type": "system",
       "street": "turn",
       "text": "\u0422\u0451\u0440\u043d: 8d.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:13 UTC",
+      "actor": "ArchBWT",
+      "actor_type": "player",
+      "street": "turn",
+      "text": "\u043f\u043e\u0441\u0442\u0430\u0432\u0438\u043b 120.",
+      "issue_number": 10
+    },
+    {
+      "time": "2026-12-10 03:13 UTC",
+      "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
+      "actor_type": "bot",
+      "street": "turn",
+      "text": "\u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 120.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:13 UTC",
+      "actor": "\u0420\u0438\u0432\u0435\u0440",
+      "actor_type": "system",
+      "street": "river",
+      "text": "\u0420\u0438\u0432\u0435\u0440: 5d.",
       "issue_number": null
     }
   ]
