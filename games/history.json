@@ -1,5 +1,11 @@
 {
   "recent_hands": [],
   "matches": [],
-  "leaderboard": {}
+  "leaderboard": {
+    "ArchBWT": {
+      "moves": 1,
+      "hands_won": 0,
+      "chips_won": 0
+    }
+  }
 }

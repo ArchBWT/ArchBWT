@@ -1,31 +1,35 @@
 {
   "match_id": 1,
   "hand_id": 1,
-  "turn_id": 0,
-  "move_seq": 0,
+  "turn_id": 1,
+  "move_seq": 1,
   "status": "playing",
-  "street": "preflop",
+  "street": "flop",
   "button": "player",
-  "player_stack": 990,
-  "bot_stack": 980,
-  "pot": 30,
-  "player_bet": 10,
+  "player_stack": 980,
+  "bot_stack": 960,
+  "pot": 60,
+  "player_bet": 0,
   "bot_bet": 20,
-  "street_raises": 0,
+  "street_raises": 1,
   "min_raise": 20,
-  "bb_option_pending": true,
+  "bb_option_pending": false,
   "street_first_checked": false,
   "player_cards": [
     "Qd",
     "4s"
   ],
-  "board": [],
+  "board": [
+    "4h",
+    "4c",
+    "9h"
+  ],
   "dealer_cards_revealed": null,
   "fair_commit": "19a986cc07bfbf7a338ea20946bcc019ddf9daf3c808d703211606c852d17e86",
   "fair_salt_revealed": null,
-  "secret_blob": "BEW17RKk1oPjiiUb6nqRdVOzZPocfCQYYQQlB2ztU760yiddBFpRfvG4QDatDhKe77uupf425f9n2v5qHD0/HAoxOYdk7aQuVMf3zHKR7YzyDMyzXT6jPrlGaEmC2FCVk60ameOoEnbws3494GPB4j19LFsMx4jyYQgAnE8UsJR71whfzt2UjcrOPYyWKOtnFF+nASojBvx3IPN/nTrXFRRmz1lIngSgsjiI6rWnS/6lVQPxApp6IEff/ilnMVsSwniDPYGo3tXYHSHMAcKwOMDBeh9ioFUt6wXt2EVy0DQ7/XTq7WQKk3ztJybklK+lP8deQ98e6pVJ6iRtIdvAwEl+GHS4FvSK1vb9FkWy3Xlp3jCBaVV3u6wHXfIy4GCo24aKkybE+jleB/lkueTsUlvDtMSUHlVAnJCC2KiO4rQefez+CJksw+7oMjcZmQcN7kTYAKwosVu9BrVduMoo1mUdtq/Zmxia1nRKdh9/Tw==",
+  "secret_blob": "MAN3RUfwTJ28ESZwS2D93nvsySNoosBFnxPKvpyKuAegp4ZmGJujC9YelqzOj0VT/ydqosPaUp7EsWP0c49AFJJxKTNzfKXqECVjAQ8c8mj/eKRzoyzLErOnnUkkaeRZ02tcC2WERwD5e+rVwdG06AJeQnVKPpdtnRqAKJTzqDFA+hqcT+4YsKZ8b7CADYyoin9BTNn2pUTk5AssLZ85lj8lDX6OJDx0PC934n2kmcxzzfd8ZJZEUAskwHWT4WLB2eq8vhcKuhACXUCrYLzL8ETZPnFv+HZIpgjWZHjCOjGxmge/KLdtzaiVSfp9h0jsqQx7cDcppyI4o4N2OoFRFla1RUX/Gsj7YoyZ/lAk5C/un3UolF9rLh7u0A0yo7Uq0lAvLKMO9dt/F+hls4y44MoeYkyCC5nHBmL9sphZOab4CeOeMpU3TawcF5g+cQ9ct9PGv/lJUh7uSLwTBTdlHQ==",
   "last_result": null,
-  "last_bot_action": "",
+  "last_bot_action": "Dealer Bot bet 20",
   "hand_log": [
     {
       "time": "2026-12-10 02:43 UTC",
@@ -33,6 +37,38 @@
       "actor_type": "system",
       "street": "preflop",
       "text": "Hand #1 dealt. Challengers post SB 10, Dealer Bot posts BB 20.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 02:45 UTC",
+      "actor": "ArchBWT",
+      "actor_type": "player",
+      "street": "preflop",
+      "text": "called 10.",
+      "issue_number": 1
+    },
+    {
+      "time": "2026-12-10 02:45 UTC",
+      "actor": "Dealer Bot",
+      "actor_type": "bot",
+      "street": "preflop",
+      "text": "checked.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 02:45 UTC",
+      "actor": "Flop",
+      "actor_type": "system",
+      "street": "flop",
+      "text": "Flop: 4h 4c 9h.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 02:45 UTC",
+      "actor": "Dealer Bot",
+      "actor_type": "bot",
+      "street": "flop",
+      "text": "bet 20.",
       "issue_number": null
     }
   ]
