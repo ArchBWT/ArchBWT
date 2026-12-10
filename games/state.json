@@ -1,31 +1,46 @@
 {
   "match_id": 1,
   "hand_id": 5,
-  "turn_id": 0,
-  "move_seq": 19,
-  "status": "playing",
-  "street": "preflop",
+  "turn_id": 1,
+  "move_seq": 20,
+  "status": "hand_over",
+  "street": "showdown",
   "button": "player",
-  "player_stack": 510,
-  "bot_stack": 1460,
-  "pot": 30,
-  "player_bet": 10,
-  "bot_bet": 20,
-  "street_raises": 0,
-  "min_raise": 20,
-  "bb_option_pending": true,
+  "player_stack": 520,
+  "bot_stack": 1480,
+  "pot": 1040,
+  "player_bet": 520,
+  "bot_bet": 520,
+  "street_raises": 1,
+  "min_raise": 500,
+  "bb_option_pending": false,
   "street_first_checked": false,
   "player_cards": [
     "3h",
     "Qh"
   ],
-  "board": [],
-  "dealer_cards_revealed": null,
+  "board": [
+    "6c",
+    "4h",
+    "Qc",
+    "9s",
+    "Kc"
+  ],
+  "dealer_cards_revealed": [
+    "3s",
+    "Qs"
+  ],
   "fair_commit": "a749f6e52ec56445fd0407f81d89747061bfd0ced223d3179ca84f9fbe18cef4",
-  "fair_salt_revealed": null,
-  "secret_blob": "PambGQ18sreSd+T+2k329LrnixLV9Fe4YACrAoilA04aY9IV7n7QLf+QqhCk/q982NAQtmn9xtvnXsLY0uL9kRANwZCIopL6WT8T0ZK9UorkxL1NOC1ktXMdgu/VTqoozl4v5jmm7wgYHW2MshGVHzxz4EaY/JytexyftmIg5JJGSz+SSFQMJYc1rO9JzJahXWMApmk+/xQc6bidzToFk6w7wAYAl1nUXhcgziLyhY411VYdkz0gnFcUbeW7b1k5Ha4lPfrEneDHLEEvOe3gs08HNp78dV4nPmzw8ESpQa6cSGiLpo8KvGVKJpyiGVzCwLYodKSsii1PsN1vvhFI1e1BVexOFV71wUME7Z5U9imiBiAGrY5ZrwAjuO42mbcqIGJd1fuZWFOrZllSlQzPNLNVQVtNMRb6TL/lOIpoI1leERAACKUA+GGfxPUeMxor+8whbB4fNa5p5g2jXjLLML3eJ236L7I6noIsgPeR9A==",
-  "last_result": null,
-  "last_bot_action": "",
+  "fair_salt_revealed": "919162cfda4b74b8808b94a6e897c35f",
+  "secret_blob": "cEc3s5TF7tG45DNj7Se5EXQ/Ff4hj+bI0BEaYQ7vtU1vpnYKiyUkBwz77wtOS+JpjKWG2iXTfk4X489eacEzY4peJ620Gx8yion6TniQRPvcohUAhDTPcs0GNAQRgTduUUcJds79Mf6JBcRLbwaaJqBqbTMRp58qQVwvCu8xr0pNAUVwGQnht1qLkn1BFvlj7CHOH8/p8xbrmCSBp3WSGQjaG73TuiRbqXUqDI8yuqp5MqZ1Mll/ro+JOu8buZGr/gKYNt6iMCOPOjoHxZBgY+eRldsnxiB5Kp+Ot/bMXwTyq+W09y8K25Tise04tONndXEHuhfgstvbmmPBrH2hQ8cAE5k+X2xVWpHL5Exsa3qC6HRd1ugLQ4EjKcQjxovA01hF+w8faF3RfF0J7FBSNgEF6laRAHIwXx5JFmWdJqsfyk1n42u1ps+GrTT9dKdrCr3WZdfA",
+  "last_result": {
+    "winner": "split",
+    "amount": 1040,
+    "reason": "\u0414\u0435\u043b\u0451\u0436 \u0431\u0430\u043d\u043a\u0430 (\u041f\u0430\u0440\u0430 \u0434\u0430\u043c)",
+    "player_hand_name": "\u041f\u0430\u0440\u0430 \u0434\u0430\u043c",
+    "bot_hand_name": "\u041f\u0430\u0440\u0430 \u0434\u0430\u043c"
+  },
+  "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 500",
   "hand_log": [
     {
       "time": "2026-12-10 03:39 UTC",
@@ -33,6 +48,38 @@
       "actor_type": "system",
       "street": "preflop",
       "text": "\u0420\u0430\u0437\u0434\u0430\u0447\u0430 #5. \u0413\u043e\u0441\u0442\u0438 \u043a\u043e\u0440\u043f\u044b \u0441\u0442\u0430\u0432\u044f\u0442 SB 10, \u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u0442\u0430\u0432\u0438\u0442 BB 20.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:40 UTC",
+      "actor": "ArchBWT",
+      "actor_type": "player",
+      "street": "preflop",
+      "text": "\u043f\u043e\u0448\u0451\u043b \u0432 \u043e\u043b\u043b-\u0438\u043d (520).",
+      "issue_number": 21
+    },
+    {
+      "time": "2026-12-10 03:40 UTC",
+      "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
+      "actor_type": "bot",
+      "street": "preflop",
+      "text": "\u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 500.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:40 UTC",
+      "actor": "\u0411\u043e\u0440\u0434",
+      "actor_type": "system",
+      "street": "preflop",
+      "text": "\u041e\u043b\u043b-\u0438\u043d \u0432\u0441\u043a\u0440\u044b\u0442\u0438\u0435: 6c 4h Qc 9s Kc.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:40 UTC",
+      "actor": "\u0428\u043e\u0443\u0434\u0430\u0443\u043d",
+      "actor_type": "system",
+      "street": "showdown",
+      "text": "\u0414\u0435\u043b\u0451\u0436 \u0431\u0430\u043d\u043a\u0430 (\u041f\u0430\u0440\u0430 \u0434\u0430\u043c) (\u0431\u0430\u043d\u043a: 1040).",
       "issue_number": null
     }
   ]

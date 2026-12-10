@@ -2,6 +2,22 @@
   "recent_hands": [
     {
       "match_id": 1,
+      "hand_id": 5,
+      "winner": "split",
+      "pot": 1040,
+      "reason": "\u0414\u0435\u043b\u0451\u0436 \u0431\u0430\u043d\u043a\u0430 (\u041f\u0430\u0440\u0430 \u0434\u0430\u043c)",
+      "finished_by": "ArchBWT",
+      "issue_number": 21,
+      "time": "2026-12-10 03:40 UTC",
+      "dealer_cards": [
+        "3s",
+        "Qs"
+      ],
+      "fair_salt": "919162cfda4b74b8808b94a6e897c35f",
+      "fair_commit": "a749f6e52ec56445fd0407f81d89747061bfd0ced223d3179ca84f9fbe18cef4"
+    },
+    {
+      "match_id": 1,
       "hand_id": 4,
       "winner": "bot",
       "pot": 1480,
@@ -65,9 +81,9 @@
   "matches": [],
   "leaderboard": {
     "ArchBWT": {
-      "moves": 16,
+      "moves": 17,
       "hands_won": 3,
-      "chips_won": 1380
+      "chips_won": 1900
     },
     "FreedomCrue": {
       "moves": 2,
