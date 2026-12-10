@@ -2,6 +2,22 @@
   "recent_hands": [
     {
       "match_id": 1,
+      "hand_id": 3,
+      "winner": "player",
+      "pot": 80,
+      "reason": "\u0413\u043e\u0441\u0442\u0438 \u043a\u043e\u0440\u043f\u044b \u043f\u043e\u0431\u0435\u0434\u0438\u043b\u0438: \u0421\u0442\u0430\u0440\u0448\u0430\u044f \u043a\u0430\u0440\u0442\u0430 (\u041a\u043e\u0440\u043e\u043b\u044c) \u043f\u0440\u043e\u0442\u0438\u0432 \u0421\u0442\u0430\u0440\u0448\u0430\u044f \u043a\u0430\u0440\u0442\u0430 (\u0414\u0430\u043c\u0430)",
+      "finished_by": "ArchBWT",
+      "issue_number": 16,
+      "time": "2026-12-10 03:19 UTC",
+      "dealer_cards": [
+        "2h",
+        "5h"
+      ],
+      "fair_salt": "2cde882af87e52a6af5cbb925d13ea39",
+      "fair_commit": "7e7aae052adbdd0b0d5a9e812039f04a9c76357d53a1d51a29a315289b884edf"
+    },
+    {
+      "match_id": 1,
       "hand_id": 2,
       "winner": "player",
       "pot": 1220,
@@ -33,9 +49,9 @@
   "matches": [],
   "leaderboard": {
     "ArchBWT": {
-      "moves": 13,
-      "hands_won": 2,
-      "chips_won": 1300
+      "moves": 14,
+      "hands_won": 3,
+      "chips_won": 1380
     }
   }
 }
