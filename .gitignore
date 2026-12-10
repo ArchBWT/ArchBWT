@@ -1,0 +1,3 @@
+__pycache__/
+*.py[cod]
+.poker_secret.tmp

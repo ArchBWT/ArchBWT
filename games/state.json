@@ -1,0 +1,39 @@
+{
+  "match_id": 1,
+  "hand_id": 1,
+  "turn_id": 0,
+  "move_seq": 0,
+  "status": "playing",
+  "street": "preflop",
+  "button": "player",
+  "player_stack": 990,
+  "bot_stack": 980,
+  "pot": 30,
+  "player_bet": 10,
+  "bot_bet": 20,
+  "street_raises": 0,
+  "min_raise": 20,
+  "bb_option_pending": true,
+  "street_first_checked": false,
+  "player_cards": [
+    "Qd",
+    "4s"
+  ],
+  "board": [],
+  "dealer_cards_revealed": null,
+  "fair_commit": "19a986cc07bfbf7a338ea20946bcc019ddf9daf3c808d703211606c852d17e86",
+  "fair_salt_revealed": null,
+  "secret_blob": "BEW17RKk1oPjiiUb6nqRdVOzZPocfCQYYQQlB2ztU760yiddBFpRfvG4QDatDhKe77uupf425f9n2v5qHD0/HAoxOYdk7aQuVMf3zHKR7YzyDMyzXT6jPrlGaEmC2FCVk60ameOoEnbws3494GPB4j19LFsMx4jyYQgAnE8UsJR71whfzt2UjcrOPYyWKOtnFF+nASojBvx3IPN/nTrXFRRmz1lIngSgsjiI6rWnS/6lVQPxApp6IEff/ilnMVsSwniDPYGo3tXYHSHMAcKwOMDBeh9ioFUt6wXt2EVy0DQ7/XTq7WQKk3ztJybklK+lP8deQ98e6pVJ6iRtIdvAwEl+GHS4FvSK1vb9FkWy3Xlp3jCBaVV3u6wHXfIy4GCo24aKkybE+jleB/lkueTsUlvDtMSUHlVAnJCC2KiO4rQefez+CJksw+7oMjcZmQcN7kTYAKwosVu9BrVduMoo1mUdtq/Zmxia1nRKdh9/Tw==",
+  "last_result": null,
+  "last_bot_action": "",
+  "hand_log": [
+    {
+      "time": "2026-12-10 02:43 UTC",
+      "actor": "Deal",
+      "actor_type": "system",
+      "street": "preflop",
+      "text": "Hand #1 dealt. Challengers post SB 10, Dealer Bot posts BB 20.",
+      "issue_number": null
+    }
+  ]
+}
