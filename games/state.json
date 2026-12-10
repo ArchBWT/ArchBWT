@@ -1,18 +1,18 @@
 {
   "match_id": 1,
   "hand_id": 2,
-  "turn_id": 3,
-  "move_seq": 9,
-  "status": "playing",
+  "turn_id": 4,
+  "move_seq": 10,
+  "status": "hand_over",
   "street": "river",
   "button": "bot",
-  "player_stack": 860,
+  "player_stack": 1220,
   "bot_stack": 780,
-  "pot": 360,
-  "player_bet": 0,
+  "pot": 1220,
+  "player_bet": 860,
   "bot_bet": 0,
-  "street_raises": 0,
-  "min_raise": 20,
+  "street_raises": 1,
+  "min_raise": 860,
   "bb_option_pending": false,
   "street_first_checked": false,
   "player_cards": [
@@ -30,8 +30,14 @@
   "fair_commit": "60d3f6a12e445f3569421da23144d1f6a0649938aa8c2e7a6977d100dabab05b",
   "fair_salt_revealed": null,
   "secret_blob": "/xjiEQQQ8IH/beDclg4uAcGnRT8lDKx509lH5YhbbpXdIRqUFuO4gUT6hi7g73q3mp2jfvgaGc8DG4sDLWmjHIoAK2v7ski0OxhD/J7eOGw+DgQaEjIMxywS1O3iG/bLyL7KHpCM65eOJib/Fr1EG63dTWG8FuA3QENTlkPAK+wl/QXOh7F0KwCG6P6ague8166t99G82nttiZXDZ2k7sn7c+r5wdwcWR11vnnYbDNpeSIOUQmEMxv/VcJir/10rK0YUrS9LeIvizx9h8F56eWrAN1RSQa5vmm7zfX9tDKOl7o98N8Y2qoM29XUxINdVdXplzn33x9Vje65/pXQsD7XBHjSQj/3RrBNT4akQhrAKZrrKwg4nnUjpJ09gdeTk1N8JwH4lgoE3E0sip04rvWfYHkRvRq237qcUJNYvGna0C3TdnfJwnC0dfbc5Fe+P1WtnAf1N",
-  "last_result": null,
-  "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 120",
+  "last_result": {
+    "winner": "player",
+    "amount": 1220,
+    "reason": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u0431\u0440\u043e\u0441\u0438\u043b \u043a\u0430\u0440\u0442\u044b",
+    "player_hand_name": null,
+    "bot_hand_name": null
+  },
+  "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u0431\u0440\u043e\u0441\u0438\u043b \u043a\u0430\u0440\u0442\u044b",
   "hand_log": [
     {
       "time": "2026-12-10 03:12 UTC",
@@ -111,6 +117,22 @@
       "actor_type": "system",
       "street": "river",
       "text": "\u0420\u0438\u0432\u0435\u0440: 5d.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:14 UTC",
+      "actor": "ArchBWT",
+      "actor_type": "player",
+      "street": "river",
+      "text": "\u043f\u043e\u0448\u0451\u043b \u0432 \u043e\u043b\u043b-\u0438\u043d (860).",
+      "issue_number": 11
+    },
+    {
+      "time": "2026-12-10 03:14 UTC",
+      "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
+      "actor_type": "bot",
+      "street": "river",
+      "text": "\u0441\u0431\u0440\u043e\u0441\u0438\u043b \u043a\u0430\u0440\u0442\u044b.",
       "issue_number": null
     }
   ]
