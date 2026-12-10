@@ -1,10 +1,10 @@
 {
   "match_id": 1,
   "hand_id": 1,
-  "turn_id": 2,
-  "move_seq": 3,
+  "turn_id": 3,
+  "move_seq": 4,
   "status": "playing",
-  "street": "turn",
+  "street": "river",
   "button": "player",
   "player_stack": 960,
   "bot_stack": 960,
@@ -23,12 +23,13 @@
     "4h",
     "4c",
     "9h",
-    "8s"
+    "8s",
+    "Kd"
   ],
   "dealer_cards_revealed": null,
   "fair_commit": "19a986cc07bfbf7a338ea20946bcc019ddf9daf3c808d703211606c852d17e86",
   "fair_salt_revealed": null,
-  "secret_blob": "4PZpuAz/LZRWfGsU+k+aDb0KbPjLos2oV4Ua1TniIum3OvEEms6zFfHZwO3QHjNL2mkJjsKF1fAtNaragxb25tPyLuTEZ54vdbpfe2AUFBXgc0IxISySM+toFbP8wEdOnJAp3eUgP8QXTiq2LeABenyve9l/kenrWmiL9nB0vMkJqcCF8aFbVi7g/0JCSyzaPatcfiTwsuSss4ISXP49Ntkp8law9yIPJZ+G6zQSF3AZST4smgp7cVc8OuY0NrDkVoxelSSoY8iy5+UxtW+ZP80zrCEsP3/LJSHa8R2cXgiKbdecVqDC3aFC/L5FDsTXssoZIrMLLnKYV0vgwtyj9O6IqQq7G0a37WqiOf3gl8JNaKcYVBwH7P3A2RoJ7DiLNKVpAELt8gu7h+O9apJx48s4ovsIi9zKgVqBxDYo7J3T+o6sodHlcttPqyK6bZfFpg7QZoKhN9MxUHQ=",
+  "secret_blob": "Mwgo4g4MSxj4bXvS0LxYc0dFdVt24BfsNhlY8fGkszhk2WhyTyS28VYwPHf4MxzcSD5sc15WMc1Km9KTafYeDg+xKLaQidZxDoRCAUMqEfnNBUNc6oxgddwXWqYdi3lzNt0xb41L3EehXl5D5+Uo2P0IO1hJbd0C9IvPxgrz3zibw4+eFe1x1EsgxZvTFxbkpxFPB8r4BYHf4oR8uF9TaRy9cCxDXfY3ptcVuxRSTAuIfRfxa5bJSd7/xVfpN8KX52+tR5VQdJhJ1lUtS1mFs9YOwPdC0spNPXuyfbVRTJ4AtVtrS9Neg8AsjjFBDkPygib/NxNrxIuwlLFywA9ihXQcPci8ltP2pIOVo1rNo8HEtbidkt9QxTTVRIsMZme0fvGgu6ScKCssMpPOqhY2suaG3zGu3rhLUCFCbOCH3W8paI1vMROPXcJdnFXVYSbUo/IMsrOJ",
   "last_result": null,
   "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u043a\u0430\u0437\u0430\u043b \u0447\u0435\u043a",
   "hand_log": [
@@ -93,6 +94,30 @@
       "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
       "actor_type": "bot",
       "street": "turn",
+      "text": "\u0441\u043a\u0430\u0437\u0430\u043b \u0447\u0435\u043a.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:01 UTC",
+      "actor": "ArchBWT",
+      "actor_type": "player",
+      "street": "turn",
+      "text": "\u0441\u043a\u0430\u0437\u0430\u043b \u0447\u0435\u043a.",
+      "issue_number": 3
+    },
+    {
+      "time": "2026-12-10 03:01 UTC",
+      "actor": "\u0420\u0438\u0432\u0435\u0440",
+      "actor_type": "system",
+      "street": "river",
+      "text": "\u0420\u0438\u0432\u0435\u0440: Kd.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:01 UTC",
+      "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
+      "actor_type": "bot",
+      "street": "river",
       "text": "\u0441\u043a\u0430\u0437\u0430\u043b \u0447\u0435\u043a.",
       "issue_number": null
     }
