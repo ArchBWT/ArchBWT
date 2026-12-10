@@ -20,27 +20,43 @@ RANK_SINGULAR = {
     7: "7",
     8: "8",
     9: "9",
-    10: "Ten",
-    11: "Jack",
-    12: "Queen",
-    13: "King",
-    14: "Ace",
+    10: "Десятка",
+    11: "Валет",
+    12: "Дама",
+    13: "Король",
+    14: "Туз",
 }
 
-RANK_PLURAL = {
-    2: "Twos",
-    3: "Threes",
-    4: "Fours",
-    5: "Fives",
-    6: "Sixes",
-    7: "Sevens",
-    8: "Eights",
-    9: "Nines",
-    10: "Tens",
-    11: "Jacks",
-    12: "Queens",
-    13: "Kings",
-    14: "Aces",
+RANK_GENITIVE_SINGULAR = {
+    2: "2",
+    3: "3",
+    4: "4",
+    5: "5",
+    6: "6",
+    7: "7",
+    8: "8",
+    9: "9",
+    10: "Десятки",
+    11: "Валета",
+    12: "Дамы",
+    13: "Короля",
+    14: "Туза",
+}
+
+RANK_GENITIVE_PLURAL = {
+    2: "двоек",
+    3: "троек",
+    4: "четвёрок",
+    5: "пятёрок",
+    6: "шестёрок",
+    7: "семёрок",
+    8: "восьмёрок",
+    9: "девяток",
+    10: "десяток",
+    11: "вальтов",
+    12: "дам",
+    13: "королей",
+    14: "тузов",
 }
 
 
@@ -64,7 +80,6 @@ def evaluate_five(cards: list[str]) -> tuple[int, tuple[int, ...]]:
     is_flush = len(set(suits)) == 1
 
     counts = Counter(ranks)
-    # Sort groups by frequency desc, then rank desc
     groups = sorted(counts.items(), key=lambda item: (item[1], item[0]), reverse=True)
     freq_pattern = tuple(freq for _, freq in groups)
     ordered_ranks = tuple(rank for rank, _ in groups)
@@ -92,27 +107,27 @@ def evaluate_five(cards: list[str]) -> tuple[int, tuple[int, ...]]:
 
 
 def describe_hand(score: tuple[int, tuple[int, ...]]) -> str:
-    """Return human-readable hand name from an evaluate_five score tuple."""
+    """Return human-readable Russian hand name from an evaluate_five score tuple."""
     cat, tie = score
     if cat == 8:
         if tie[0] == 14:
-            return "Royal Flush"
-        return f"Straight Flush ({RANK_SINGULAR[tie[0]]}-high)"
+            return "Роял-флеш"
+        return f"Стрит-флеш (до {RANK_GENITIVE_SINGULAR[tie[0]]})"
     if cat == 7:
-        return f"Four of a Kind ({RANK_PLURAL[tie[0]]})"
+        return f"Каре из {RANK_GENITIVE_PLURAL[tie[0]]}"
     if cat == 6:
-        return f"Full House ({RANK_PLURAL[tie[0]]} full of {RANK_PLURAL[tie[1]]})"
+        return f"Фулл-хаус ({RANK_GENITIVE_PLURAL[tie[0]]} и {RANK_GENITIVE_PLURAL[tie[1]]})"
     if cat == 5:
-        return f"Flush ({RANK_SINGULAR[tie[0]]}-high)"
+        return f"Флеш (старшая — {RANK_SINGULAR[tie[0]]})"
     if cat == 4:
-        return f"Straight ({RANK_SINGULAR[tie[0]]}-high)"
+        return f"Стрит (до {RANK_GENITIVE_SINGULAR[tie[0]]})"
     if cat == 3:
-        return f"Three of a Kind ({RANK_PLURAL[tie[0]]})"
+        return f"Тройка {RANK_GENITIVE_PLURAL[tie[0]]}"
     if cat == 2:
-        return f"Two Pair ({RANK_PLURAL[tie[0]]} & {RANK_PLURAL[tie[1]]})"
+        return f"Две пары ({RANK_GENITIVE_PLURAL[tie[0]]} и {RANK_GENITIVE_PLURAL[tie[1]]})"
     if cat == 1:
-        return f"Pair of {RANK_PLURAL[tie[0]]}"
-    return f"High Card ({RANK_SINGULAR[tie[0]]})"
+        return f"Пара {RANK_GENITIVE_PLURAL[tie[0]]}"
+    return f"Старшая карта ({RANK_SINGULAR[tie[0]]})"
 
 
 def evaluate_best(cards: list[str]) -> tuple[tuple[int, tuple[int, ...]], list[str], str]:
@@ -134,15 +149,15 @@ def evaluate_best(cards: list[str]) -> tuple[tuple[int, tuple[int, ...]], list[s
 
 
 def describe_preflop(hole: list[str]) -> str:
-    """Return short pre-flop label for 2 hole cards."""
+    """Return short Russian pre-flop label for 2 hole cards."""
     if len(hole) != 2:
         return ""
     r1, r2 = sorted((RANK_VALUE[hole[0][0]], RANK_VALUE[hole[1][0]]), reverse=True)
     suited = hole[0][1] == hole[1][1]
     if r1 == r2:
-        return f"Pocket {RANK_PLURAL[r1]}"
-    suffix = "Suited" if suited else "Offsuit"
-    return f"{RANK_SINGULAR[r1]}-{RANK_SINGULAR[r2]} {suffix}"
+        return f"Карманная пара {RANK_GENITIVE_PLURAL[r1]}"
+    suffix = "одномастные" if suited else "разномастные"
+    return f"{RANK_SINGULAR[r1]}–{RANK_SINGULAR[r2]} {suffix}"
 
 
 def estimate_equity(

@@ -48,17 +48,17 @@ class TestCrypto(unittest.TestCase):
 class TestEvaluator(unittest.TestCase):
     def test_all_hand_categories_ordered(self) -> None:
         hands = [
-            (["2c", "5d", "7h", "9s", "Kd"], 0, "High Card (King)"),
-            (["As", "Ac", "7h", "9s", "2d"], 1, "Pair of Aces"),
-            (["As", "Ac", "Th", "Ts", "2d"], 2, "Two Pair (Aces & Tens)"),
-            (["Jh", "Js", "Jd", "4c", "9s"], 3, "Three of a Kind (Jacks)"),
-            (["Ah", "2c", "3d", "4s", "5h"], 4, "Straight (5-high)"),
-            (["8h", "9h", "Th", "Jh", "Qc"], 4, "Straight (Queen-high)"),
-            (["2s", "5s", "9s", "Js", "As"], 5, "Flush (Ace-high)"),
-            (["Kh", "Kd", "Ks", "Tc", "Th"], 6, "Full House (Kings full of Tens)"),
-            (["Ac", "Ad", "Ah", "As", "7c"], 7, "Four of a Kind (Aces)"),
-            (["5d", "6d", "7d", "8d", "9d"], 8, "Straight Flush (9-high)"),
-            (["Ts", "Js", "Qs", "Ks", "As"], 8, "Royal Flush"),
+            (["2c", "5d", "7h", "9s", "Kd"], 0, "Старшая карта (Король)"),
+            (["As", "Ac", "7h", "9s", "2d"], 1, "Пара тузов"),
+            (["As", "Ac", "Th", "Ts", "2d"], 2, "Две пары (тузов и десяток)"),
+            (["Jh", "Js", "Jd", "4c", "9s"], 3, "Тройка вальтов"),
+            (["Ah", "2c", "3d", "4s", "5h"], 4, "Стрит (до 5)"),
+            (["8h", "9h", "Th", "Jh", "Qc"], 4, "Стрит (до Дамы)"),
+            (["2s", "5s", "9s", "Js", "As"], 5, "Флеш (старшая — Туз)"),
+            (["Kh", "Kd", "Ks", "Tc", "Th"], 6, "Фулл-хаус (королей и десяток)"),
+            (["Ac", "Ad", "Ah", "As", "7c"], 7, "Каре из тузов"),
+            (["5d", "6d", "7d", "8d", "9d"], 8, "Стрит-флеш (до 9)"),
+            (["Ts", "Js", "Qs", "Ks", "As"], 8, "Роял-флеш"),
         ]
         scores = []
         for cards, expected_cat, expected_name in hands:
@@ -76,8 +76,8 @@ class TestEvaluator(unittest.TestCase):
         self.assertEqual(evaluate_five(["Ah", "Ad", "Ks", "Kc", "2d"])[0], 2)
 
     def test_preflop_and_equity(self) -> None:
-        self.assertEqual(describe_preflop(["As", "Ad"]), "Pocket Aces")
-        self.assertEqual(describe_preflop(["As", "Ks"]), "Ace-King Suited")
+        self.assertEqual(describe_preflop(["As", "Ad"]), "Карманная пара тузов")
+        self.assertEqual(describe_preflop(["As", "Ks"]), "Туз–Король одномастные")
         eq_aces = estimate_equity(["As", "Ah"], [], iterations=120, rng=random.Random(42))
         self.assertGreater(eq_aces, 0.70)
 
@@ -193,8 +193,10 @@ class TestRenderers(unittest.TestCase):
         svg = render_table_svg(state)
         root = ET.fromstring(svg)
         self.assertTrue(root.tag.endswith("svg"))
+        self.assertIn("ПОКЕРНЫЙ СТОЛ В КОРПЕ TALARC", svg)
 
         readme = render_readme(state, history, "ArchBWT", "ArchBWT")
+        self.assertIn("Покерный стол в корпе TalArc", readme)
         self.assertIn("games/table.0.svg", readme)
         self.assertIn("issues/new?title=poker%3Ah1%3At0%3A", readme)
         self.assertIn(state["fair_commit"], readme)

@@ -103,6 +103,17 @@ def cmd_play(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_rerender(args: argparse.Namespace) -> int:
+    root = Path(args.root).resolve()
+    state = json.loads((root / "games" / "state.json").read_text(encoding="utf-8"))
+    history = json.loads((root / "games" / "history.json").read_text(encoding="utf-8"))
+    if args.bump:
+        state["move_seq"] += 1
+    _write_artifacts(root, state, history, args.owner, args.repo)
+    print(f"Rerendered Match #{state['match_id']} Hand #{state['hand_id']} (move_seq={state['move_seq']})")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="GitHub Profile Poker CLI")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -123,6 +134,13 @@ def main() -> int:
     p_play.add_argument("--issue-number", default=None, help="Override ISSUE_NUMBER")
     p_play.add_argument("--author", default=None, help="Override ISSUE_AUTHOR")
     p_play.set_defaults(func=cmd_play)
+
+    p_rerender = sub.add_parser("rerender", help="Re-render table SVG and README from current state")
+    p_rerender.add_argument("--root", default=".", help="Repository root path")
+    p_rerender.add_argument("--owner", default="ArchBWT", help="GitHub repo owner")
+    p_rerender.add_argument("--repo", default="ArchBWT", help="GitHub repo name")
+    p_rerender.add_argument("--bump", action="store_true", help="Increment move_seq to bust GitHub Camo cache")
+    p_rerender.set_defaults(func=cmd_rerender)
 
     args = parser.parse_args()
     return args.func(args)

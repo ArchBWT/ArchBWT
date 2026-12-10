@@ -2,7 +2,7 @@
   "match_id": 1,
   "hand_id": 1,
   "turn_id": 1,
-  "move_seq": 1,
+  "move_seq": 2,
   "status": "playing",
   "street": "flop",
   "button": "player",
@@ -29,14 +29,14 @@
   "fair_salt_revealed": null,
   "secret_blob": "MAN3RUfwTJ28ESZwS2D93nvsySNoosBFnxPKvpyKuAegp4ZmGJujC9YelqzOj0VT/ydqosPaUp7EsWP0c49AFJJxKTNzfKXqECVjAQ8c8mj/eKRzoyzLErOnnUkkaeRZ02tcC2WERwD5e+rVwdG06AJeQnVKPpdtnRqAKJTzqDFA+hqcT+4YsKZ8b7CADYyoin9BTNn2pUTk5AssLZ85lj8lDX6OJDx0PC934n2kmcxzzfd8ZJZEUAskwHWT4WLB2eq8vhcKuhACXUCrYLzL8ETZPnFv+HZIpgjWZHjCOjGxmge/KLdtzaiVSfp9h0jsqQx7cDcppyI4o4N2OoFRFla1RUX/Gsj7YoyZ/lAk5C/un3UolF9rLh7u0A0yo7Uq0lAvLKMO9dt/F+hls4y44MoeYkyCC5nHBmL9sphZOab4CeOeMpU3TawcF5g+cQ9ct9PGv/lJUh7uSLwTBTdlHQ==",
   "last_result": null,
-  "last_bot_action": "Dealer Bot bet 20",
+  "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u043f\u043e\u0441\u0442\u0430\u0432\u0438\u043b 20",
   "hand_log": [
     {
       "time": "2026-12-10 02:43 UTC",
-      "actor": "Deal",
+      "actor": "\u0420\u0430\u0437\u0434\u0430\u0447\u0430",
       "actor_type": "system",
       "street": "preflop",
-      "text": "Hand #1 dealt. Challengers post SB 10, Dealer Bot posts BB 20.",
+      "text": "\u0420\u0430\u0437\u0434\u0430\u0447\u0430 #1. \u0413\u043e\u0441\u0442\u0438 \u043a\u043e\u0440\u043f\u044b \u0441\u0442\u0430\u0432\u044f\u0442 SB 10, \u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u0442\u0430\u0432\u0438\u0442 BB 20.",
       "issue_number": null
     },
     {
@@ -44,31 +44,31 @@
       "actor": "ArchBWT",
       "actor_type": "player",
       "street": "preflop",
-      "text": "called 10.",
+      "text": "\u0443\u0440\u0430\u0432\u043d\u044f\u043b 10.",
       "issue_number": 1
     },
     {
       "time": "2026-12-10 02:45 UTC",
-      "actor": "Dealer Bot",
+      "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
       "actor_type": "bot",
       "street": "preflop",
-      "text": "checked.",
+      "text": "\u0441\u043a\u0430\u0437\u0430\u043b \u0447\u0435\u043a.",
       "issue_number": null
     },
     {
       "time": "2026-12-10 02:45 UTC",
-      "actor": "Flop",
+      "actor": "\u0424\u043b\u043e\u043f",
       "actor_type": "system",
       "street": "flop",
-      "text": "Flop: 4h 4c 9h.",
+      "text": "\u0424\u043b\u043e\u043f: 4h 4c 9h.",
       "issue_number": null
     },
     {
       "time": "2026-12-10 02:45 UTC",
-      "actor": "Dealer Bot",
+      "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
       "actor_type": "bot",
       "street": "flop",
-      "text": "bet 20.",
+      "text": "\u043f\u043e\u0441\u0442\u0430\u0432\u0438\u043b 20.",
       "issue_number": null
     }
   ]

@@ -1,4 +1,4 @@
-"""README.md renderer for interactive GitHub Profile Texas Hold'em Poker."""
+"""Russian README.md renderer for «Покерный стол в корпе TalArc»."""
 
 from __future__ import annotations
 
@@ -8,6 +8,14 @@ from urllib.parse import quote
 from poker.engine import get_valid_actions
 
 SUIT_EMOJI = {"s": "♠", "h": "♥", "d": "♦", "c": "♣"}
+
+STREET_RU = {
+    "preflop": "Префлоп",
+    "flop": "Флоп",
+    "turn": "Тёрн",
+    "river": "Ривер",
+    "showdown": "Шоудаун",
+}
 
 
 def _fmt_card(card: str) -> str:
@@ -21,9 +29,9 @@ def _fmt_cards(cards: list[str]) -> str:
 
 def _issue_link(repo_owner: str, repo_name: str, issue_title: str, description: str) -> str:
     body = (
-        "Just click **Create** (or **Submit new issue**) — no need to edit anything!\n\n"
-        f"> Action: `{issue_title}` ({description})\n"
-        "> Your move will update the table in ~15–30 seconds."
+        "Просто нажми **Create** (или **Submit new issue**) — редактировать ничего не нужно!\n\n"
+        f"> Ход: `{issue_title}` ({description})\n"
+        "> Стол обновится автоматически примерно за 15–30 секунд."
     )
     return (
         f"https://github.com/{repo_owner}/{repo_name}/issues/new"
@@ -37,7 +45,7 @@ def render_readme(
     repo_owner: str = "ArchBWT",
     repo_name: str = "ArchBWT",
 ) -> str:
-    """Render the full GitHub profile README.md."""
+    """Render the Russian GitHub profile README.md for TalArc Poker Table."""
     move_seq = state["move_seq"]
     img_url = (
         f"https://raw.githubusercontent.com/{repo_owner}/{repo_name}/main/games/table.{move_seq}.svg"
@@ -45,16 +53,18 @@ def render_readme(
     actions = get_valid_actions(state)
 
     lines: list[str] = [
-        "# 🃏 GitHub Profile Poker — Texas Hold'em vs Dealer Bot",
+        "# ♠️ Покерный стол в корпе TalArc",
+        "",
+        "*Вечер в лаунж-зоне TalArc: деплой прошёл чисто, кофе остыл — самое время раскинуть в безлимитный Техасский холдем.*",
         "",
         (
-            f"Welcome to my profile! Visitors team up as **Challengers** against an AI **Dealer Bot** "
-            f"in **No-Limit Texas Hold'em** (Blinds `10/20`, starting stacks `1,000`). "
-            f"**Match #{state['match_id']} • Hand #{state['hand_id']}** is live — click any action below to play!"
+            f"Все гости профиля играют одной командой (**Гости корпы**) против нашего **Крупье TalArc** "
+            f"(блайнды `10/20`, стартовые стеки `1 000`). "
+            f"Сейчас идёт **Матч #{state['match_id']} • Раздача #{state['hand_id']}** — выбирай ход в таблице ниже и жми Submit!"
         ),
         "",
         '<p align="center">',
-        f'  <img src="{img_url}" width="840" alt="Texas Hold\'em Poker Table" />',
+        f'  <img src="{img_url}" width="840" alt="Покерный стол в корпе TalArc" />',
         "</p>",
         "",
     ]
@@ -63,31 +73,31 @@ def render_readme(
     if state["status"] == "match_over" and state.get("last_result"):
         res = state["last_result"]
         lines.append(
-            f"> 🏆 **Match #{state['match_id']} Complete!** {res['reason']} "
-            f"(Pot: `{res['amount']}`). Final stacks — Challengers: `{state['player_stack']}`, Dealer Bot: `{state['bot_stack']}`."
+            f"> 🏆 **Матч #{state['match_id']} завершён!** {res['reason']} "
+            f"(банк: `{res['amount']}`). Итоговые стеки — Гости корпы: `{state['player_stack']}`, Крупье TalArc: `{state['bot_stack']}`."
         )
     elif state["status"] == "hand_over" and state.get("last_result"):
         res = state["last_result"]
         lines.append(
-            f"> 🎴 **Hand #{state['hand_id']} Result:** {res['reason']} "
-            f"(Pot: `{res['amount']}`). Stacks — Challengers: `{state['player_stack']}`, Dealer Bot: `{state['bot_stack']}`."
+            f"> 🎴 **Итог раздачи #{state['hand_id']}:** {res['reason']} "
+            f"(банк: `{res['amount']}`). Стеки — Гости корпы: `{state['player_stack']}`, Крупье TalArc: `{state['bot_stack']}`."
         )
     else:
         bot_note = f" | 🤖 *{state['last_bot_action']}*" if state.get("last_bot_action") else ""
         lines.append(
-            f"> 🎯 **Your Cards:** {_fmt_cards(state['player_cards'])} | "
-            f"**Board:** {_fmt_cards(state['board'])} | "
-            f"**Pot:** `{state['pot']}` | "
-            f"**Stacks:** You `{state['player_stack']}` vs Bot `{state['bot_stack']}`{bot_note}"
+            f"> 🎯 **Твои карты:** {_fmt_cards(state['player_cards'])} | "
+            f"**Борд:** {_fmt_cards(state['board'])} | "
+            f"**Банк:** `{state['pot']}` | "
+            f"**Стеки:** Вы `{state['player_stack']}` vs Крупье `{state['bot_stack']}`{bot_note}"
         )
     lines.append("")
 
     # Action choices table
     lines.extend(
         [
-            "### 🎮 Make Your Move *(click a choice, then hit Submit Issue)*",
+            "### 🎯 Твой ход *(нажми на вариант и отправь Issue)*",
             "",
-            "| Action | Details |",
+            "| Действие | Описание |",
             "| :--- | :--- |",
         ]
     )
@@ -101,10 +111,10 @@ def render_readme(
         [
             "---",
             "",
-            f"<details open>",
-            f"<summary><b>📋 Hand #{state['hand_id']} Action Log</b></summary>",
+            "<details open>",
+            f"<summary><b>📋 Хроника раздачи #{state['hand_id']}</b></summary>",
             "",
-            "| Time | Actor | Street | Action | Issue |",
+            "| Время | Участник | Улица | Действие | Issue |",
             "| :---: | :--- | :---: | :--- | :---: |",
         ]
     )
@@ -116,16 +126,17 @@ def render_readme(
                 f"**[{actor}](https://github.com/{actor})**"
             )
         elif entry["actor_type"] == "bot":
-            actor_cell = "🤖 **Dealer Bot**"
+            actor_cell = "🤖 **Крупье TalArc**"
         else:
             actor_cell = f"🃏 *{actor}*"
+        street_ru = STREET_RU.get(entry["street"], entry["street"])
         issue_cell = (
             f"[#{entry['issue_number']}](https://github.com/{repo_owner}/{repo_name}/issues/{entry['issue_number']})"
             if entry.get("issue_number")
             else "—"
         )
         lines.append(
-            f"| {entry['time']} | {actor_cell} | `{entry['street']}` | {entry['text']} | {issue_cell} |"
+            f"| {entry['time']} | {actor_cell} | `{street_ru}` | {entry['text']} | {issue_cell} |"
         )
     lines.extend(["", "</details>", ""])
 
@@ -139,14 +150,14 @@ def render_readme(
     lines.extend(
         [
             "<details>",
-            f"<summary><b>🏆 Challenger Leaderboard ({len(lb)} players)</b></summary>",
+            f"<summary><b>🏆 Завсегдатаи корпы TalArc ({len(lb)} игроков)</b></summary>",
             "",
         ]
     )
     if sorted_lb:
         lines.extend(
             [
-                "| Rank | Player | Moves | Hands Won | Chips Won |",
+                "| Место | Игрок | Ходов | Побед | Фишек |",
                 "| :---: | :--- | :---: | :---: | :---: |",
             ]
         )
@@ -159,7 +170,7 @@ def render_readme(
                 f"| {idx} | {user_cell} | {stats['moves']} | {stats['hands_won']} | {stats['chips_won']} |"
             )
     else:
-        lines.append("*No player moves recorded yet — make the first move above!*")
+        lines.append("*Пока никто не заходил за стол — сделай первый ход выше!*")
     lines.extend(["", "</details>", ""])
 
     # Recent Hands & Matches
@@ -168,45 +179,49 @@ def render_readme(
     lines.extend(
         [
             "<details>",
-            f"<summary><b>📜 Recent Hands &amp; Match History ({len(recent_hands)} hands, {len(matches)} finished matches)</b></summary>",
+            f"<summary><b>📜 Архив раздач и матчей ({len(recent_hands)} раздач, {len(matches)} матчей)</b></summary>",
             "",
         ]
     )
     if matches:
-        lines.append("#### Completed Matches")
+        lines.append("#### Завершённые матчи")
         for m in matches[:10]:
-            who = "🏆 Challengers" if m["winner"] == "player" else "🤖 Dealer Bot"
+            who = "🏆 Гости корпы" if m["winner"] == "player" else "🤖 Крупье TalArc"
             lines.append(
-                f"- **Match #{m['match_id']}**: {who} won in {m['hands_played']} hands ({m['finished_at']})"
+                f"- **Матч #{m['match_id']}**: {who} победил за {m['hands_played']} раздач ({m['finished_at']})"
             )
         lines.append("")
     if recent_hands:
         lines.extend(
             [
-                "#### Recent Hands",
-                "| Match / Hand | Winner | Pot | Outcome | Finished By |",
+                "#### Последние раздачи",
+                "| Матч / Раздача | Победитель | Банк | Итог | Завершил |",
                 "| :---: | :---: | :---: | :--- | :---: |",
             ]
         )
         for h in recent_hands[:15]:
-            win_badge = "👥 Challengers" if h["winner"] == "player" else ("🤖 Bot" if h["winner"] == "bot" else "🤝 Split")
+            win_badge = (
+                "👥 Гости"
+                if h["winner"] == "player"
+                else ("🤖 Крупье" if h["winner"] == "bot" else "🤝 Делёж")
+            )
             by = f"[{h['finished_by']}](https://github.com/{h['finished_by']})" if h.get("finished_by") else "—"
             lines.append(
-                f"| M#{h['match_id']} H#{h['hand_id']} | {win_badge} | `{h['pot']}` | {h['reason']} | {by} |"
+                f"| М#{h['match_id']} Р#{h['hand_id']} | {win_badge} | `{h['pot']}` | {h['reason']} | {by} |"
             )
     else:
-        lines.append("*No completed hands yet.*")
+        lines.append("*Завершённых раздач пока нет — текущая партия в самом разгаре.*")
     lines.extend(["", "</details>", ""])
 
     # Provably Fair verification
     lines.extend(
         [
             "<details>",
-            "<summary><b>🔒 Provably Fair Verification</b></summary>",
+            "<summary><b>🔒 Проверка честности (Provably Fair)</b></summary>",
             "",
-            "Dealer Bot's hole cards and the undealt deck are encrypted in `games/state.json` using `POKER_SECRET` in GitHub Actions Secrets, so nobody can peek mid-hand.",
+            "Карты крупье и оставшаяся колода зашифрованы в `games/state.json` ключом `POKER_SECRET` из GitHub Actions Secrets — подсмотреть их до вскрытия невозможно.",
             "",
-            f"- **Current Hand #{state['hand_id']} SHA-256 Commit:** `{state['fair_commit']}`",
+            f"- **SHA-256 хэш раздачи #{state['hand_id']}:** `{state['fair_commit']}`",
         ]
     )
     if state.get("dealer_cards_revealed") and state.get("fair_salt_revealed"):
@@ -214,24 +229,23 @@ def render_readme(
         salt = state["fair_salt_revealed"]
         lines.extend(
             [
-                f"- **Revealed Dealer Cards:** `{revealed}`",
-                f"- **Revealed Salt:** `{salt}`",
-                f"- **Verify locally:** `printf '%s' '{revealed}|{salt}' | sha256sum`",
+                f"- **Вскрытые карты крупье:** `{revealed}`",
+                f"- **Раскрытая соль (salt):** `{salt}`",
+                f"- **Проверить локально:** `printf '%s' '{revealed}|{salt}' | sha256sum`",
             ]
         )
     else:
-        lines.append("- *Dealer cards and salt are revealed automatically whenever a hand reaches Showdown.*")
-        # Also show last showdown reveal if available in recent_hands
+        lines.append("- *Карты крупье и соль автоматически раскрываются, когда раздача доходит до шоудауна.*")
         for h in recent_hands:
             if h.get("dealer_cards") and h.get("fair_salt"):
                 revealed = ",".join(h["dealer_cards"])
                 lines.extend(
                     [
                         "",
-                        f"**Last Showdown (M#{h['match_id']} H#{h['hand_id']}):**",
-                        f"- Commit: `{h['fair_commit']}`",
-                        f"- Cards: `{revealed}` | Salt: `{h['fair_salt']}`",
-                        f"- Verify: `printf '%s' '{revealed}|{h['fair_salt']}' | sha256sum`",
+                        f"**Последний шоудаун (М#{h['match_id']} Р#{h['hand_id']}):**",
+                        f"- Хэш: `{h['fair_commit']}`",
+                        f"- Карты: `{revealed}` | Соль: `{h['fair_salt']}`",
+                        f"- Проверка: `printf '%s' '{revealed}|{h['fair_salt']}' | sha256sum`",
                     ]
                 )
                 break

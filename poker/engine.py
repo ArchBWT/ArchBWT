@@ -78,7 +78,7 @@ def new_match(
         "move_seq": move_seq,
         "status": "hand_over",
         "street": "preflop",
-        "button": "bot",  # Will flip to "player" on Hand #1
+        "button": "bot",  # Flips to "player" on Hand #1
         "player_stack": STARTING_STACK,
         "bot_stack": STARTING_STACK,
         "pot": 0,
@@ -159,27 +159,25 @@ def deal_next_hand(
         bb_paid = _post_blind(state, "bot", BIG_BLIND)
         _append_log(
             state,
-            "Deal",
+            "Раздача",
             "system",
-            f"Hand #{state['hand_id']} dealt. Challengers post SB {sb_paid}, Dealer Bot posts BB {bb_paid}.",
+            f"Раздача #{state['hand_id']}. Гости корпы ставят SB {sb_paid}, Крупье TalArc ставит BB {bb_paid}.",
         )
     else:
         sb_paid = _post_blind(state, "bot", SMALL_BLIND)
         bb_paid = _post_blind(state, "player", BIG_BLIND)
         _append_log(
             state,
-            "Deal",
+            "Раздача",
             "system",
-            f"Hand #{state['hand_id']} dealt. Dealer Bot posts SB {sb_paid}, Challengers post BB {bb_paid}.",
+            f"Раздача #{state['hand_id']}. Крупье TalArc ставит SB {sb_paid}, Гости корпы ставят BB {bb_paid}.",
         )
 
-    # Check if blinds already put someone all-in with no further betting possible
     if _is_allin_locked(state):
         _refund_uncalled_bet(state)
         _runout_to_showdown(state, secret, history=history, author=None, issue_number=None)
         return state
 
-    # In heads-up, button acts first pre-flop
     if state["button"] == "bot":
         _bot_turn(state, history, secret, author=None, issue_number=None, rng=rng)
 
@@ -189,7 +187,6 @@ def deal_next_hand(
 def _is_allin_locked(state: dict[str, Any]) -> bool:
     if state["player_stack"] > 0 and state["bot_stack"] > 0:
         return False
-    # If one player is all-in and the other has matched or exceeded their bet
     if state["player_stack"] == 0 and state["bot_bet"] >= state["player_bet"]:
         return True
     if state["bot_stack"] == 0 and state["player_bet"] >= state["bot_bet"]:
@@ -239,7 +236,6 @@ def _finish_hand(
     else:
         half = pot // 2
         rem = pot - half * 2
-        # Odd chip goes to first player after button (standard rule)
         if state["button"] == "player":
             state["bot_stack"] += half + rem
             state["player_stack"] += half
@@ -299,7 +295,7 @@ def _finish_hand(
                     "winner": match_winner,
                     "hands_played": state["hand_id"],
                     "finished_at": _now_iso(),
-                    "winning_player": author if match_winner == "player" else "Dealer Bot",
+                    "winning_player": author if match_winner == "player" else "Крупье TalArc",
                 },
             )
             history["matches"] = history["matches"][:25]
@@ -322,15 +318,15 @@ def _resolve_showdown(
 
     if p_score > b_score:
         winner = "player"
-        reason = f"Challengers win with {p_name} vs {b_name}"
+        reason = f"Гости корпы победили: {p_name} против {b_name}"
     elif b_score > p_score:
         winner = "bot"
-        reason = f"Dealer Bot wins with {b_name} vs {p_name}"
+        reason = f"Крупье TalArc победил: {b_name} против {p_name}"
     else:
         winner = "split"
-        reason = f"Split pot ({p_name})"
+        reason = f"Делёж банка ({p_name})"
 
-    _append_log(state, "Showdown", "system", f"{reason} (Pot: {state['pot']}).")
+    _append_log(state, "Шоудаун", "system", f"{reason} (банк: {state['pot']}).")
     _finish_hand(
         state,
         history,
@@ -357,9 +353,9 @@ def _runout_to_showdown(
         _draw_community_cards(state, secret, needed)
         _append_log(
             state,
-            "Board",
+            "Борд",
             "system",
-            f"All-in runout: {' '.join(state['board'])}.",
+            f"Олл-ин вскрытие: {' '.join(state['board'])}.",
         )
     _resolve_showdown(state, secret, history, author, issue_number)
 
@@ -387,20 +383,19 @@ def _advance_street(
     if state["street"] == "preflop":
         state["street"] = "flop"
         _draw_community_cards(state, secret, 3)
-        _append_log(state, "Flop", "system", f"Flop: {' '.join(state['board'])}.")
+        _append_log(state, "Флоп", "system", f"Флоп: {' '.join(state['board'])}.")
     elif state["street"] == "flop":
         state["street"] = "turn"
         _draw_community_cards(state, secret, 1)
-        _append_log(state, "Turn", "system", f"Turn: {state['board'][-1]}.")
+        _append_log(state, "Тёрн", "system", f"Тёрн: {state['board'][-1]}.")
     elif state["street"] == "turn":
         state["street"] = "river"
         _draw_community_cards(state, secret, 1)
-        _append_log(state, "River", "system", f"River: {state['board'][-1]}.")
+        _append_log(state, "Ривер", "system", f"Ривер: {state['board'][-1]}.")
     elif state["street"] == "river":
         _resolve_showdown(state, secret, history, author, issue_number)
         return
 
-    # Post-flop: non-button acts first. If button == "player", bot acts first!
     if state["button"] == "player":
         _bot_turn(state, history, secret, author=author, issue_number=issue_number, rng=rng)
 
@@ -418,7 +413,6 @@ def _bot_choose_action(
     bot_stack = state["bot_stack"]
 
     if to_call == 0:
-        # Never fold for free; decide between check, value bet, or occasional bluff
         can_bet = bot_stack > 0 and state["player_stack"] > 0
         if not can_bet:
             return ("check", 0)
@@ -433,11 +427,9 @@ def _bot_choose_action(
                 return ("bet", bet_amt)
         return ("check", 0)
 
-    # Facing a bet / raise
     call_amt = min(to_call, bot_stack)
     pot_odds = call_amt / max(1, pot + call_amt)
 
-    # Never open-fold SB pre-flop for 0.5 BB
     if state["street"] == "preflop" and state["street_raises"] == 0 and to_call <= SMALL_BLIND:
         if equity >= 0.58 and bot_stack > call_amt + BIG_BLIND * 2 and state["player_stack"] > BIG_BLIND:
             raise_total = min(state["player_bet"] + BIG_BLIND * 2, state["bot_bet"] + bot_stack)
@@ -461,7 +453,6 @@ def _bot_choose_action(
     if equity + 0.04 >= pot_odds or (call_amt <= BIG_BLIND and equity >= 0.32):
         return ("call", call_amt)
 
-    # Occasional bluff-raise/call on small bets
     if call_amt <= max(BIG_BLIND * 2, pot * 0.35) and generator.random() < 0.12:
         return ("call", call_amt)
 
@@ -485,21 +476,21 @@ def _bot_turn(
     to_call = max(0, state["player_bet"] - state["bot_bet"])
 
     if action == "fold":
-        state["last_bot_action"] = "Dealer Bot folded"
-        _append_log(state, "Dealer Bot", "bot", "folded.")
+        state["last_bot_action"] = "Крупье TalArc сбросил карты"
+        _append_log(state, "Крупье TalArc", "bot", "сбросил карты.")
         _finish_hand(
             state,
             history,
             winner="player",
-            reason="Dealer Bot folded",
+            reason="Крупье TalArc сбросил карты",
             author=author,
             issue_number=issue_number,
         )
         return
 
     if action == "check":
-        state["last_bot_action"] = "Dealer Bot checked"
-        _append_log(state, "Dealer Bot", "bot", "checked.")
+        state["last_bot_action"] = "Крупье TalArc сказал чек"
+        _append_log(state, "Крупье TalArc", "bot", "сказал чек.")
         if state["street"] == "preflop" and state["bb_option_pending"]:
             state["bb_option_pending"] = False
             _advance_street(state, secret, history, author, issue_number, rng=rng)
@@ -515,13 +506,14 @@ def _bot_turn(
         state["bot_bet"] += paid
         state["pot"] += paid
         is_allin = state["bot_stack"] == 0
-        state["last_bot_action"] = (
-            f"Dealer Bot called All-In ({paid})" if is_allin else f"Dealer Bot called {paid}"
-        )
-        _append_log(state, "Dealer Bot", "bot", state["last_bot_action"].replace("Dealer Bot ", "") + ".")
+        if is_allin:
+            state["last_bot_action"] = f"Крупье TalArc заколлировал олл-ин ({paid})"
+            _append_log(state, "Крупье TalArc", "bot", f"заколлировал олл-ин ({paid}).")
+        else:
+            state["last_bot_action"] = f"Крупье TalArc заколлировал {paid}"
+            _append_log(state, "Крупье TalArc", "bot", f"заколлировал {paid}.")
 
         if state["street"] == "preflop" and state["bb_option_pending"] and state["button"] == "bot" and state["player_stack"] > 0:
-            # Bot (SB) limped; Player (BB) still has option
             return
         _advance_street(state, secret, history, author, issue_number, rng=rng)
         return
@@ -535,8 +527,8 @@ def _bot_turn(
         state["min_raise"] = max(BIG_BLIND, amt)
         state["street_first_checked"] = False
         state["bb_option_pending"] = False
-        state["last_bot_action"] = f"Dealer Bot bet {amt}"
-        _append_log(state, "Dealer Bot", "bot", f"bet {amt}.")
+        state["last_bot_action"] = f"Крупье TalArc поставил {amt}"
+        _append_log(state, "Крупье TalArc", "bot", f"поставил {amt}.")
         return
 
     if action == "raise":
@@ -549,8 +541,8 @@ def _bot_turn(
         state["min_raise"] = max(state["min_raise"], state["bot_bet"] - prev_high)
         state["street_first_checked"] = False
         state["bb_option_pending"] = False
-        state["last_bot_action"] = f"Dealer Bot raised to {state['bot_bet']}"
-        _append_log(state, "Dealer Bot", "bot", f"raised to {state['bot_bet']}.")
+        state["last_bot_action"] = f"Крупье TalArc поднял до {state['bot_bet']}"
+        _append_log(state, "Крупье TalArc", "bot", f"поднял до {state['bot_bet']}.")
         return
 
     if action == "allin":
@@ -564,13 +556,13 @@ def _bot_turn(
             state["min_raise"] = max(state["min_raise"], state["bot_bet"] - prev_high)
             state["street_first_checked"] = False
             state["bb_option_pending"] = False
-            state["last_bot_action"] = f"Dealer Bot went All-In ({state['bot_bet']})"
-            _append_log(state, "Dealer Bot", "bot", f"went All-In ({state['bot_bet']}).")
+            state["last_bot_action"] = f"Крупье TalArc пошёл в олл-ин ({state['bot_bet']})"
+            _append_log(state, "Крупье TalArc", "bot", f"пошёл в олл-ин ({state['bot_bet']}).")
             if state["player_stack"] == 0:
                 _advance_street(state, secret, history, author, issue_number, rng=rng)
         else:
-            state["last_bot_action"] = f"Dealer Bot called All-In ({amt})"
-            _append_log(state, "Dealer Bot", "bot", f"called All-In ({amt}).")
+            state["last_bot_action"] = f"Крупье TalArc заколлировал олл-ин ({amt})"
+            _append_log(state, "Крупье TalArc", "bot", f"заколлировал олл-ин ({amt}).")
             _advance_street(state, secret, history, author, issue_number, rng=rng)
 
 
@@ -581,9 +573,9 @@ def get_valid_actions(state: dict[str, Any]) -> list[dict[str, str]]:
         return [
             {
                 "id": "new",
-                "label": "🔄 Start New Match",
+                "label": "🔄 Начать новый матч",
                 "issue_title": f"poker:m{m_id}:new",
-                "description": "Reset stacks to 1,000 each and deal Match #" + str(m_id + 1),
+                "description": f"Сбросить стеки до 1 000 и начать Матч #{m_id + 1}",
             }
         ]
 
@@ -593,9 +585,9 @@ def get_valid_actions(state: dict[str, Any]) -> list[dict[str, str]]:
         return [
             {
                 "id": "next",
-                "label": "🃏 Deal Next Hand",
+                "label": "🃏 Следующая раздача",
                 "issue_title": f"poker:h{h_id}:t{t_id}:next",
-                "description": "Swap the dealer button and deal the next hand",
+                "description": "Передать фишку дилера и раздать новые карты",
             }
         ]
 
@@ -614,9 +606,9 @@ def get_valid_actions(state: dict[str, Any]) -> list[dict[str, str]]:
         actions.append(
             {
                 "id": "check",
-                "label": "✅ Check",
+                "label": "✅ Чек",
                 "issue_title": f"poker:h{h_id}:t{t_id}:check",
-                "description": "Pass the action with no additional bet",
+                "description": "Передать ход без ставки",
             }
         )
         if p_stack > 0 and b_stack > 0:
@@ -630,32 +622,32 @@ def get_valid_actions(state: dict[str, Any]) -> list[dict[str, str]]:
                     actions.append(
                         {
                             "id": f"bet{b}",
-                            "label": f"💰 Bet {b}",
+                            "label": f"💰 Бет {b}",
                             "issue_title": f"poker:h{h_id}:t{t_id}:bet{b}",
-                            "description": f"Bet {b} chips into the {pot}-chip pot",
+                            "description": f"Поставить {b} фишек в банк {pot}",
                         }
                     )
             actions.append(
                 {
                     "id": "allin",
-                    "label": f"🔥 All-In ({p_stack})",
+                    "label": f"🔥 Олл-ин ({p_stack})",
                     "issue_title": f"poker:h{h_id}:t{t_id}:allin",
-                    "description": f"Shove your remaining {p_stack} chips",
+                    "description": f"Поставить все оставшиеся {p_stack} фишек",
                 }
             )
     else:
         call_amt = min(to_call, p_stack)
         call_label = (
-            f"📞 Call All-In ({call_amt})"
+            f"📞 Колл олл-ин ({call_amt})"
             if call_amt == p_stack
-            else f"📞 Call {call_amt}"
+            else f"📞 Колл {call_amt}"
         )
         actions.append(
             {
                 "id": "call",
                 "label": call_label,
                 "issue_title": f"poker:h{h_id}:t{t_id}:call",
-                "description": f"Match the {call_amt}-chip bet",
+                "description": f"Уравнять ставку ({call_amt} фишек)",
             }
         )
         if state["street_raises"] < 3 and p_stack > to_call and b_stack > 0:
@@ -670,26 +662,26 @@ def get_valid_actions(state: dict[str, Any]) -> list[dict[str, str]]:
                     actions.append(
                         {
                             "id": f"raise{r_total}",
-                            "label": f"⬆️ Raise to {r_total}",
+                            "label": f"⬆️ Рейз до {r_total}",
                             "issue_title": f"poker:h{h_id}:t{t_id}:raise{r_total}",
-                            "description": f"Raise total street bet to {r_total}",
+                            "description": f"Поднять общую ставку на улице до {r_total}",
                         }
                     )
         if p_stack > to_call and b_stack > 0:
             actions.append(
                 {
                     "id": "allin",
-                    "label": f"🔥 All-In ({p_stack})",
+                    "label": f"🔥 Олл-ин ({p_stack})",
                     "issue_title": f"poker:h{h_id}:t{t_id}:allin",
-                    "description": f"Shove your remaining {p_stack} chips",
+                    "description": f"Поставить все оставшиеся {p_stack} фишек",
                 }
             )
         actions.append(
             {
                 "id": "fold",
-                "label": "🏳️ Fold",
+                "label": "🏳️ Фолд",
                 "issue_title": f"poker:h{h_id}:t{t_id}:fold",
-                "description": "Surrender the pot to Dealer Bot",
+                "description": "Сбросить карты и отдать банк крупье",
             }
         )
 
@@ -715,14 +707,14 @@ def apply_issue_command(
         m_act = ISSUE_COMMAND_RE.match(title)
         if m_new or m_act:
             reason = (
-                f"This move (`{title}`) is no longer valid — another player already acted or the hand moved on "
-                f"(current: Match #{state['match_id']}, Hand #{state['hand_id']}, Turn #{state['turn_id']}, status `{state['status']}`).\n\n"
-                "Head back to the [profile page](../../) to pick one of the latest moves!"
+                f"Этот ход (`{title}`) уже устарел — кто-то из гостей корпы успел походить раньше "
+                f"(сейчас: Матч #{state['match_id']}, Раздача #{state['hand_id']}, Ход #{state['turn_id']}, статус `{state['status']}`).\n\n"
+                "Вернись на [страницу профиля](../../), чтобы выбрать актуальное действие!"
             )
         else:
             reason = (
-                f"Unrecognized poker command `{title}`.\n\n"
-                "Please use one of the action links on the [profile page](../../)."
+                f"Неизвестная покерная команда `{title}`.\n\n"
+                "Пожалуйста, выбери одно из доступных действий на [странице профиля](../../)."
             )
         return state, history, False, reason, "not_planned"
 
@@ -744,38 +736,37 @@ def apply_issue_command(
             rng=rng,
         )
         comment = (
-            f"@{author} started **Match #{next_match_id}**! "
-            f"Your cards: `{' '.join(new_state['player_cards'])}`."
-            + (f" {new_state['last_bot_action']}." if new_state["last_bot_action"] else "")
+            f"@{author} запустил **Матч #{next_match_id}** за покерным столом TalArc! "
+            f"Карты гостей: `{' '.join(new_state['player_cards'])}`."
+            + (f" 🤖 {new_state['last_bot_action']}." if new_state["last_bot_action"] else "")
         )
         return new_state, history, True, comment, "completed"
 
     if action_id == "next":
         state = deal_next_hand(state, secret, history=history, rng=rng)
         comment = (
-            f"@{author} dealt **Hand #{state['hand_id']}**! "
-            f"Your cards: `{' '.join(state['player_cards'])}`."
-            + (f" {state['last_bot_action']}." if state["last_bot_action"] else "")
+            f"@{author} начал **Раздачу #{state['hand_id']}**! "
+            f"Карты гостей: `{' '.join(state['player_cards'])}`."
+            + (f" 🤖 {state['last_bot_action']}." if state["last_bot_action"] else "")
         )
         return state, history, True, comment, "completed"
 
-    # Active play action
     to_call = max(0, state["bot_bet"] - state["player_bet"])
     if action_id == "fold":
-        _append_log(state, author, "player", "folded.", issue_number=issue_number)
+        _append_log(state, author, "player", "сбросил карты.", issue_number=issue_number)
         _finish_hand(
             state,
             history,
             winner="bot",
-            reason=f"{author} folded",
+            reason=f"{author} сбросил карты",
             author=author,
             issue_number=issue_number,
         )
-        comment = f"@{author} folded. Dealer Bot wins the **{state['pot']}**-chip pot."
+        comment = f"@{author} сбросил карты. Крупье TalArc забирает банк **{state['pot']}**."
         return state, history, True, comment, "completed"
 
     if action_id == "check":
-        _append_log(state, author, "player", "checked.", issue_number=issue_number)
+        _append_log(state, author, "player", "сказал чек.", issue_number=issue_number)
         if state["street"] == "preflop" and state["bb_option_pending"]:
             state["bb_option_pending"] = False
             _advance_street(state, secret, history, author, issue_number, rng=rng)
@@ -789,11 +780,10 @@ def apply_issue_command(
         state["player_stack"] -= paid
         state["player_bet"] += paid
         state["pot"] += paid
-        msg = f"called All-In ({paid})." if state["player_stack"] == 0 else f"called {paid}."
+        msg = f"уравнял олл-ин ({paid})." if state["player_stack"] == 0 else f"уравнял {paid}."
         _append_log(state, author, "player", msg, issue_number=issue_number)
 
         if state["street"] == "preflop" and state["bb_option_pending"] and state["button"] == "player" and state["bot_stack"] > 0:
-            # Player (SB) limped; Bot (BB) gets its option
             _bot_turn(state, history, secret, author=author, issue_number=issue_number, rng=rng)
         else:
             _advance_street(state, secret, history, author, issue_number, rng=rng)
@@ -806,7 +796,7 @@ def apply_issue_command(
         state["min_raise"] = max(BIG_BLIND, amt)
         state["street_first_checked"] = False
         state["bb_option_pending"] = False
-        _append_log(state, author, "player", f"bet {amt}.", issue_number=issue_number)
+        _append_log(state, author, "player", f"поставил {amt}.", issue_number=issue_number)
         _bot_turn(state, history, secret, author=author, issue_number=issue_number, rng=rng)
     elif action_id.startswith("raise"):
         r_total = int(action_id[5:])
@@ -819,7 +809,7 @@ def apply_issue_command(
         state["min_raise"] = max(state["min_raise"], state["player_bet"] - prev_high)
         state["street_first_checked"] = False
         state["bb_option_pending"] = False
-        _append_log(state, author, "player", f"raised to {state['player_bet']}.", issue_number=issue_number)
+        _append_log(state, author, "player", f"поднял до {state['player_bet']}.", issue_number=issue_number)
         _bot_turn(state, history, secret, author=author, issue_number=issue_number, rng=rng)
     elif action_id == "allin":
         amt = state["player_stack"]
@@ -832,21 +822,21 @@ def apply_issue_command(
             state["min_raise"] = max(state["min_raise"], state["player_bet"] - prev_high)
             state["street_first_checked"] = False
             state["bb_option_pending"] = False
-            _append_log(state, author, "player", f"went All-In ({state['player_bet']}).", issue_number=issue_number)
+            _append_log(state, author, "player", f"пошёл в олл-ин ({state['player_bet']}).", issue_number=issue_number)
             if state["bot_stack"] == 0:
                 _advance_street(state, secret, history, author, issue_number, rng=rng)
             else:
                 _bot_turn(state, history, secret, author=author, issue_number=issue_number, rng=rng)
         else:
-            _append_log(state, author, "player", f"called All-In ({amt}).", issue_number=issue_number)
+            _append_log(state, author, "player", f"уравнял олл-ин ({amt}).", issue_number=issue_number)
             _advance_street(state, secret, history, author, issue_number, rng=rng)
 
-    parts = [f"@{author} played **{chosen['label']}**."]
+    parts = [f"@{author} сыграл **{chosen['label']}**."]
     if state["last_bot_action"]:
         parts.append(f"🤖 {state['last_bot_action']}.")
     if state["last_result"]:
-        parts.append(f"🏆 **{state['last_result']['reason']}** (Pot: {state['last_result']['amount']}).")
+        parts.append(f"🏆 **{state['last_result']['reason']}** (банк: {state['last_result']['amount']}).")
     elif state["board"]:
-        parts.append(f"Board: `{' '.join(state['board'])}` | Pot: **{state['pot']}**.")
-    parts.append("Check the updated table on the [profile page](../../)!")
+        parts.append(f"Борд: `{' '.join(state['board'])}` | Банк: **{state['pot']}**.")
+    parts.append("Обновлённый стол — на [странице профиля](../../)!")
     return state, history, True, " ".join(parts), "completed"

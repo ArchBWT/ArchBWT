@@ -1,4 +1,4 @@
-name: Poker Table Move
+name: Покерный стол TalArc
 
 on:
   issues:
@@ -46,7 +46,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A games/ README.md
           if ! git diff --cached --quiet; then
-            git commit -m "Poker move #${{ github.event.issue.number }} by @${{ github.event.issue.user.login }}"
+            git commit -m "Покер TalArc: ход #${{ github.event.issue.number }} от @${{ github.event.issue.user.login }}"
             git push origin main
           fi
 
@@ -54,7 +54,7 @@ jobs:
         uses: actions/github-script@v7
         with:
           script: |
-            const body = process.env.POKER_COMMENT || "Move processed.";
+            const body = process.env.POKER_COMMENT || "Ход обработан.";
             const stateReason = process.env.POKER_REASON || "completed";
             await github.rest.issues.createComment({
               owner: context.repo.owner,
