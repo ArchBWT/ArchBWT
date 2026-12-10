@@ -1,138 +1,38 @@
 {
   "match_id": 1,
-  "hand_id": 2,
-  "turn_id": 4,
-  "move_seq": 10,
-  "status": "hand_over",
-  "street": "river",
-  "button": "bot",
-  "player_stack": 1220,
-  "bot_stack": 780,
-  "pot": 1220,
-  "player_bet": 860,
-  "bot_bet": 0,
-  "street_raises": 1,
-  "min_raise": 860,
-  "bb_option_pending": false,
+  "hand_id": 3,
+  "turn_id": 0,
+  "move_seq": 11,
+  "status": "playing",
+  "street": "preflop",
+  "button": "player",
+  "player_stack": 1210,
+  "bot_stack": 760,
+  "pot": 30,
+  "player_bet": 10,
+  "bot_bet": 20,
+  "street_raises": 0,
+  "min_raise": 20,
+  "bb_option_pending": true,
   "street_first_checked": false,
   "player_cards": [
-    "Qs",
-    "4c"
+    "Kc",
+    "2s"
   ],
-  "board": [
-    "Jc",
-    "Qd",
-    "3d",
-    "8d",
-    "5d"
-  ],
+  "board": [],
   "dealer_cards_revealed": null,
-  "fair_commit": "60d3f6a12e445f3569421da23144d1f6a0649938aa8c2e7a6977d100dabab05b",
+  "fair_commit": "7e7aae052adbdd0b0d5a9e812039f04a9c76357d53a1d51a29a315289b884edf",
   "fair_salt_revealed": null,
-  "secret_blob": "/xjiEQQQ8IH/beDclg4uAcGnRT8lDKx509lH5YhbbpXdIRqUFuO4gUT6hi7g73q3mp2jfvgaGc8DG4sDLWmjHIoAK2v7ski0OxhD/J7eOGw+DgQaEjIMxywS1O3iG/bLyL7KHpCM65eOJib/Fr1EG63dTWG8FuA3QENTlkPAK+wl/QXOh7F0KwCG6P6ague8166t99G82nttiZXDZ2k7sn7c+r5wdwcWR11vnnYbDNpeSIOUQmEMxv/VcJir/10rK0YUrS9LeIvizx9h8F56eWrAN1RSQa5vmm7zfX9tDKOl7o98N8Y2qoM29XUxINdVdXplzn33x9Vje65/pXQsD7XBHjSQj/3RrBNT4akQhrAKZrrKwg4nnUjpJ09gdeTk1N8JwH4lgoE3E0sip04rvWfYHkRvRq237qcUJNYvGna0C3TdnfJwnC0dfbc5Fe+P1WtnAf1N",
-  "last_result": {
-    "winner": "player",
-    "amount": 1220,
-    "reason": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u0431\u0440\u043e\u0441\u0438\u043b \u043a\u0430\u0440\u0442\u044b",
-    "player_hand_name": null,
-    "bot_hand_name": null
-  },
-  "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u0431\u0440\u043e\u0441\u0438\u043b \u043a\u0430\u0440\u0442\u044b",
+  "secret_blob": "cOY/bTBnlDFg+D0+MK3BoyWbD8eL/uxNDq5aKt2mbQMQVCnVq4lMmlK9tJlun9bpeAAiDXcfUcfbKyFThVYTFCPohTf+869HhXOn+mtkc3K7e/5bR2IXG6YuGSLTEis5XbOE6Wg/SnP9N4PplaUn4EKcPCfxr2ftjt7Ci0YcAXMGn5OEtOWl9L3kUZwpfZRXVNrDPEm8wxa9BUcfoZc+I8WvEz/hIqq79PvuSd0kCNAAEdHxqRq4huP7PAS71yYnAi69Kdd30Akw1VaoGGtDeIpBZraW0569AvcDLoYnHIC3gbzTabqla7zPYHWwGdEzyOU/NQ+X4lLBfpEtCAumm520oJZfe6nmnn9BhuYT94huzDgYzgRa510Z+5IxPoaHld88YkBulz3K2nxfFhKDb63bGLeRVhNMjfPqe7Cwyp5MJATnqKe9uId1OSqaYsOBmlEBFMVAPIqsCoa0z0lQ3H9kVDmiLbNr9/YbsHbTeQ==",
+  "last_result": null,
+  "last_bot_action": "",
   "hand_log": [
     {
-      "time": "2026-12-10 03:12 UTC",
+      "time": "2026-12-10 03:14 UTC",
       "actor": "\u0420\u0430\u0437\u0434\u0430\u0447\u0430",
       "actor_type": "system",
       "street": "preflop",
-      "text": "\u0420\u0430\u0437\u0434\u0430\u0447\u0430 #2. \u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u0442\u0430\u0432\u0438\u0442 SB 10, \u0413\u043e\u0441\u0442\u0438 \u043a\u043e\u0440\u043f\u044b \u0441\u0442\u0430\u0432\u044f\u0442 BB 20.",
-      "issue_number": null
-    },
-    {
-      "time": "2026-12-10 03:12 UTC",
-      "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
-      "actor_type": "bot",
-      "street": "preflop",
-      "text": "\u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 10.",
-      "issue_number": null
-    },
-    {
-      "time": "2026-12-10 03:12 UTC",
-      "actor": "ArchBWT",
-      "actor_type": "player",
-      "street": "preflop",
-      "text": "\u0441\u043a\u0430\u0437\u0430\u043b \u0447\u0435\u043a.",
-      "issue_number": 8
-    },
-    {
-      "time": "2026-12-10 03:12 UTC",
-      "actor": "\u0424\u043b\u043e\u043f",
-      "actor_type": "system",
-      "street": "flop",
-      "text": "\u0424\u043b\u043e\u043f: Jc Qd 3d.",
-      "issue_number": null
-    },
-    {
-      "time": "2026-12-10 03:13 UTC",
-      "actor": "ArchBWT",
-      "actor_type": "player",
-      "street": "flop",
-      "text": "\u043f\u043e\u0441\u0442\u0430\u0432\u0438\u043b 40.",
-      "issue_number": 9
-    },
-    {
-      "time": "2026-12-10 03:13 UTC",
-      "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
-      "actor_type": "bot",
-      "street": "flop",
-      "text": "\u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 40.",
-      "issue_number": null
-    },
-    {
-      "time": "2026-12-10 03:13 UTC",
-      "actor": "\u0422\u0451\u0440\u043d",
-      "actor_type": "system",
-      "street": "turn",
-      "text": "\u0422\u0451\u0440\u043d: 8d.",
-      "issue_number": null
-    },
-    {
-      "time": "2026-12-10 03:13 UTC",
-      "actor": "ArchBWT",
-      "actor_type": "player",
-      "street": "turn",
-      "text": "\u043f\u043e\u0441\u0442\u0430\u0432\u0438\u043b 120.",
-      "issue_number": 10
-    },
-    {
-      "time": "2026-12-10 03:13 UTC",
-      "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
-      "actor_type": "bot",
-      "street": "turn",
-      "text": "\u0437\u0430\u043a\u043e\u043b\u043b\u0438\u0440\u043e\u0432\u0430\u043b 120.",
-      "issue_number": null
-    },
-    {
-      "time": "2026-12-10 03:13 UTC",
-      "actor": "\u0420\u0438\u0432\u0435\u0440",
-      "actor_type": "system",
-      "street": "river",
-      "text": "\u0420\u0438\u0432\u0435\u0440: 5d.",
-      "issue_number": null
-    },
-    {
-      "time": "2026-12-10 03:14 UTC",
-      "actor": "ArchBWT",
-      "actor_type": "player",
-      "street": "river",
-      "text": "\u043f\u043e\u0448\u0451\u043b \u0432 \u043e\u043b\u043b-\u0438\u043d (860).",
-      "issue_number": 11
-    },
-    {
-      "time": "2026-12-10 03:14 UTC",
-      "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
-      "actor_type": "bot",
-      "street": "river",
-      "text": "\u0441\u0431\u0440\u043e\u0441\u0438\u043b \u043a\u0430\u0440\u0442\u044b.",
+      "text": "\u0420\u0430\u0437\u0434\u0430\u0447\u0430 #3. \u0413\u043e\u0441\u0442\u0438 \u043a\u043e\u0440\u043f\u044b \u0441\u0442\u0430\u0432\u044f\u0442 SB 10, \u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u0442\u0430\u0432\u0438\u0442 BB 20.",
       "issue_number": null
     }
   ]
