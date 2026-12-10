@@ -89,6 +89,11 @@
       "moves": 2,
       "hands_won": 0,
       "chips_won": 0
+    },
+    "removespread": {
+      "moves": 1,
+      "hands_won": 0,
+      "chips_won": 0
     }
   }
 }
