@@ -1,12 +1,12 @@
 {
   "match_id": 1,
   "hand_id": 1,
-  "turn_id": 3,
-  "move_seq": 4,
-  "status": "playing",
-  "street": "river",
+  "turn_id": 4,
+  "move_seq": 5,
+  "status": "hand_over",
+  "street": "showdown",
   "button": "player",
-  "player_stack": 960,
+  "player_stack": 1040,
   "bot_stack": 960,
   "pot": 80,
   "player_bet": 0,
@@ -14,7 +14,7 @@
   "street_raises": 0,
   "min_raise": 20,
   "bb_option_pending": false,
-  "street_first_checked": true,
+  "street_first_checked": false,
   "player_cards": [
     "Qd",
     "4s"
@@ -26,11 +26,20 @@
     "8s",
     "Kd"
   ],
-  "dealer_cards_revealed": null,
+  "dealer_cards_revealed": [
+    "Js",
+    "3c"
+  ],
   "fair_commit": "19a986cc07bfbf7a338ea20946bcc019ddf9daf3c808d703211606c852d17e86",
-  "fair_salt_revealed": null,
+  "fair_salt_revealed": "8179a66ba2920ec8594c016a699a8627",
   "secret_blob": "Mwgo4g4MSxj4bXvS0LxYc0dFdVt24BfsNhlY8fGkszhk2WhyTyS28VYwPHf4MxzcSD5sc15WMc1Km9KTafYeDg+xKLaQidZxDoRCAUMqEfnNBUNc6oxgddwXWqYdi3lzNt0xb41L3EehXl5D5+Uo2P0IO1hJbd0C9IvPxgrz3zibw4+eFe1x1EsgxZvTFxbkpxFPB8r4BYHf4oR8uF9TaRy9cCxDXfY3ptcVuxRSTAuIfRfxa5bJSd7/xVfpN8KX52+tR5VQdJhJ1lUtS1mFs9YOwPdC0spNPXuyfbVRTJ4AtVtrS9Neg8AsjjFBDkPygib/NxNrxIuwlLFywA9ihXQcPci8ltP2pIOVo1rNo8HEtbidkt9QxTTVRIsMZme0fvGgu6ScKCssMpPOqhY2suaG3zGu3rhLUCFCbOCH3W8paI1vMROPXcJdnFXVYSbUo/IMsrOJ",
-  "last_result": null,
+  "last_result": {
+    "winner": "player",
+    "amount": 80,
+    "reason": "\u0413\u043e\u0441\u0442\u0438 \u043a\u043e\u0440\u043f\u044b \u043f\u043e\u0431\u0435\u0434\u0438\u043b\u0438: \u0422\u0440\u043e\u0439\u043a\u0430 \u0447\u0435\u0442\u0432\u0451\u0440\u043e\u043a \u043f\u0440\u043e\u0442\u0438\u0432 \u041f\u0430\u0440\u0430 \u0447\u0435\u0442\u0432\u0451\u0440\u043e\u043a",
+    "player_hand_name": "\u0422\u0440\u043e\u0439\u043a\u0430 \u0447\u0435\u0442\u0432\u0451\u0440\u043e\u043a",
+    "bot_hand_name": "\u041f\u0430\u0440\u0430 \u0447\u0435\u0442\u0432\u0451\u0440\u043e\u043a"
+  },
   "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u043a\u0430\u0437\u0430\u043b \u0447\u0435\u043a",
   "hand_log": [
     {
@@ -119,6 +128,22 @@
       "actor_type": "bot",
       "street": "river",
       "text": "\u0441\u043a\u0430\u0437\u0430\u043b \u0447\u0435\u043a.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-10 03:02 UTC",
+      "actor": "ArchBWT",
+      "actor_type": "player",
+      "street": "river",
+      "text": "\u0441\u043a\u0430\u0437\u0430\u043b \u0447\u0435\u043a.",
+      "issue_number": 5
+    },
+    {
+      "time": "2026-12-10 03:02 UTC",
+      "actor": "\u0428\u043e\u0443\u0434\u0430\u0443\u043d",
+      "actor_type": "system",
+      "street": "showdown",
+      "text": "\u0413\u043e\u0441\u0442\u0438 \u043a\u043e\u0440\u043f\u044b \u043f\u043e\u0431\u0435\u0434\u0438\u043b\u0438: \u0422\u0440\u043e\u0439\u043a\u0430 \u0447\u0435\u0442\u0432\u0451\u0440\u043e\u043a \u043f\u0440\u043e\u0442\u0438\u0432 \u041f\u0430\u0440\u0430 \u0447\u0435\u0442\u0432\u0451\u0440\u043e\u043a (\u0431\u0430\u043d\u043a: 80).",
       "issue_number": null
     }
   ]

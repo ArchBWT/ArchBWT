@@ -1,11 +1,28 @@
 {
-  "recent_hands": [],
+  "recent_hands": [
+    {
+      "match_id": 1,
+      "hand_id": 1,
+      "winner": "player",
+      "pot": 80,
+      "reason": "\u0413\u043e\u0441\u0442\u0438 \u043a\u043e\u0440\u043f\u044b \u043f\u043e\u0431\u0435\u0434\u0438\u043b\u0438: \u0422\u0440\u043e\u0439\u043a\u0430 \u0447\u0435\u0442\u0432\u0451\u0440\u043e\u043a \u043f\u0440\u043e\u0442\u0438\u0432 \u041f\u0430\u0440\u0430 \u0447\u0435\u0442\u0432\u0451\u0440\u043e\u043a",
+      "finished_by": "ArchBWT",
+      "issue_number": 5,
+      "time": "2026-12-10 03:02 UTC",
+      "dealer_cards": [
+        "Js",
+        "3c"
+      ],
+      "fair_salt": "8179a66ba2920ec8594c016a699a8627",
+      "fair_commit": "19a986cc07bfbf7a338ea20946bcc019ddf9daf3c808d703211606c852d17e86"
+    }
+  ],
   "matches": [],
   "leaderboard": {
     "ArchBWT": {
-      "moves": 3,
-      "hands_won": 0,
-      "chips_won": 0
+      "moves": 4,
+      "hands_won": 1,
+      "chips_won": 80
     }
   }
 }
