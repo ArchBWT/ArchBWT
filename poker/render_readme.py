@@ -83,7 +83,7 @@ def render_readme(
     else:
         bot_note = f" | 🤖 *{state['last_bot_action']}*" if state.get("last_bot_action") else ""
         lines.append(
-            f"> ⛀⛁ **Твои карты:** {_fmt_cards(state['player_cards'])} | "
+            f"> 🃏 **Твои карты:** {_fmt_cards(state['player_cards'])} | "
             f"**Борд:** {_fmt_cards(state['board'])} | "
             f"**Банк:** `{state['pot']}` | "
             f"⛀⛁ **Стеки:** Вы `{state['player_stack']}` vs Крупье `{state['bot_stack']}`{bot_note}"
