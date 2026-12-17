@@ -72,13 +72,13 @@ def render_readme(
         res = state["last_result"]
         lines.append(
             f"> 🏆 **Матч #{state['match_id']} завершён!** {res['reason']} "
-            f"(банк: `{res['amount']}`). Итоговые стеки — Гости корпы: `{state['player_stack']}`, Крупье TalArc: `{state['bot_stack']}`."
+            f"(банк: `{res['amount']}`). ⛀⛁ Итоговые стеки — Гости корпы: `{state['player_stack']}`, Крупье TalArc: `{state['bot_stack']}`."
         )
     elif state["status"] == "hand_over" and state.get("last_result"):
         res = state["last_result"]
         lines.append(
             f"> 🎴 **Итог раздачи #{state['hand_id']}:** {res['reason']} "
-            f"(банк: `{res['amount']}`). Стеки — Гости корпы: `{state['player_stack']}`, Крупье TalArc: `{state['bot_stack']}`."
+            f"(банк: `{res['amount']}`). ⛀⛁ Стеки — Гости корпы: `{state['player_stack']}`, Крупье TalArc: `{state['bot_stack']}`."
         )
     else:
         bot_note = f" | 🤖 *{state['last_bot_action']}*" if state.get("last_bot_action") else ""
@@ -86,14 +86,14 @@ def render_readme(
             f"> ⛀⛁ **Твои карты:** {_fmt_cards(state['player_cards'])} | "
             f"**Борд:** {_fmt_cards(state['board'])} | "
             f"**Банк:** `{state['pot']}` | "
-            f"**Стеки:** Вы `{state['player_stack']}` vs Крупье `{state['bot_stack']}`{bot_note}"
+            f"⛀⛁ **Стеки:** Вы `{state['player_stack']}` vs Крупье `{state['bot_stack']}`{bot_note}"
         )
     lines.append("")
 
     # Action choices table
     lines.extend(
         [
-            "### ⛀⛁ Твой ход *(выбрасывай карты давай)*",
+            "### Твой ход *(выбрасывай карты давай)*",
             "",
             "| Действие | Описание |",
             "| :--- | :--- |",
