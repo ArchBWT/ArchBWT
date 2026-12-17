@@ -69,3 +69,7 @@
 - Проверка: `printf '%s' '3c,3d|9c42e7797bbc2e421e3ad47c19994863' | sha256sum`
 
 </details>
+
+<p align="center">
+  <b>꧁ঔৣ☬✞𝕿𝖆𝖑𝕬𝖗𝖈✞☬ঔৣ꧂</b>
+</p>

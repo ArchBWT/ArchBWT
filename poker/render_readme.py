@@ -247,6 +247,16 @@ def render_readme(
                     ]
                 )
                 break
-    lines.extend(["", "</details>", ""])
+    lines.extend(
+        [
+            "",
+            "</details>",
+            "",
+            '<p align="center">',
+            "  <b>꧁ঔৣ☬✞𝕿𝖆𝖑𝕬𝖗𝖈✞☬ঔৣ꧂</b>",
+            "</p>",
+            "",
+        ]
+    )
 
     return "\n".join(lines)
