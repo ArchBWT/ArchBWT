@@ -1,39 +1,31 @@
 # ♠️ Покерный стол в корпе TalArc
 
-Все гости профиля играют одной командой (**Гости корпы**) против нашего **Крупье TalArc** (блайнды `10/20`, стартовые стеки `1 000`). Сейчас идёт **Матч #1 • Раздача #6** — выбирай ход в таблице ниже и жми Submit!
+Все гости профиля играют одной командой (**Гости корпы**) против нашего **Крупье TalArc** (блайнды `10/20`, стартовые стеки `1 000`). Сейчас идёт **Матч #1 • Раздача #7** — выбирай ход в таблице ниже и жми Submit!
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ArchBWT/ArchBWT/main/games/table.25.svg" width="840" alt="Покерный стол в корпе TalArc" />
+  <img src="https://raw.githubusercontent.com/ArchBWT/ArchBWT/main/games/table.26.svg" width="840" alt="Покерный стол в корпе TalArc" />
 </p>
 
-> 🎴 **Итог раздачи #6:** Гости корпы победили: Пара королей против Пара троек (банк: `120`). Стеки — Гости корпы: `580`, Крупье TalArc: `1420`.
+> 🎯 **Твои карты:** `3♣` `J♦` | **Борд:** — | **Банк:** `30` | **Стеки:** Вы `570` vs Крупье `1400`
 
 ### 🎯 Твой ход *(выбрасывай карты давай)*
 
 | Действие | Описание |
 | :--- | :--- |
-| [**🃏 Следующая раздача**](https://github.com/ArchBWT/ArchBWT/issues/new?title=poker%3Ah6%3At4%3Anext&body=%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%BD%D0%B0%D0%B6%D0%BC%D0%B8%20%2A%2ACreate%2A%2A%20%28%D0%B8%D0%BB%D0%B8%20%2A%2ASubmit%20new%20issue%2A%2A%29%20%E2%80%94%20%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B8%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B5%20%D0%BD%D1%83%D0%B6%D0%BD%D0%BE%21%0A%0A%3E%20%D0%A5%D0%BE%D0%B4%3A%20%60poker%3Ah6%3At4%3Anext%60%20%28%D0%9F%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%82%D1%8C%20%D1%84%D0%B8%D1%88%D0%BA%D1%83%20%D0%B4%D0%B8%D0%BB%D0%B5%D1%80%D0%B0%20%D0%B8%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B0%D1%82%D1%8C%20%D0%BD%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BA%D0%B0%D1%80%D1%82%D1%8B%29%0A%3E%20%D0%A1%D1%82%D0%BE%D0%BB%20%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%81%D1%8F%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%BE%20%D0%B7%D0%B0%2015%E2%80%9330%20%D1%81%D0%B5%D0%BA%D1%83%D0%BD%D0%B4.) | Передать фишку дилера и раздать новые карты |
+| [**📞 Колл 10**](https://github.com/ArchBWT/ArchBWT/issues/new?title=poker%3Ah7%3At0%3Acall&body=%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%BD%D0%B0%D0%B6%D0%BC%D0%B8%20%2A%2ACreate%2A%2A%20%28%D0%B8%D0%BB%D0%B8%20%2A%2ASubmit%20new%20issue%2A%2A%29%20%E2%80%94%20%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B8%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B5%20%D0%BD%D1%83%D0%B6%D0%BD%D0%BE%21%0A%0A%3E%20%D0%A5%D0%BE%D0%B4%3A%20%60poker%3Ah7%3At0%3Acall%60%20%28%D0%A3%D1%80%D0%B0%D0%B2%D0%BD%D1%8F%D1%82%D1%8C%20%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D1%83%20%2810%20%D1%84%D0%B8%D1%88%D0%B5%D0%BA%29%29%0A%3E%20%D0%A1%D1%82%D0%BE%D0%BB%20%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%81%D1%8F%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%BE%20%D0%B7%D0%B0%2015%E2%80%9330%20%D1%81%D0%B5%D0%BA%D1%83%D0%BD%D0%B4.) | Уравнять ставку (10 фишек) |
+| [**⬆️ Рейз до 40**](https://github.com/ArchBWT/ArchBWT/issues/new?title=poker%3Ah7%3At0%3Araise40&body=%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%BD%D0%B0%D0%B6%D0%BC%D0%B8%20%2A%2ACreate%2A%2A%20%28%D0%B8%D0%BB%D0%B8%20%2A%2ASubmit%20new%20issue%2A%2A%29%20%E2%80%94%20%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B8%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B5%20%D0%BD%D1%83%D0%B6%D0%BD%D0%BE%21%0A%0A%3E%20%D0%A5%D0%BE%D0%B4%3A%20%60poker%3Ah7%3At0%3Araise40%60%20%28%D0%9F%D0%BE%D0%B4%D0%BD%D1%8F%D1%82%D1%8C%20%D0%BE%D0%B1%D1%89%D1%83%D1%8E%20%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D1%83%20%D0%BD%D0%B0%20%D1%83%D0%BB%D0%B8%D1%86%D0%B5%20%D0%B4%D0%BE%2040%29%0A%3E%20%D0%A1%D1%82%D0%BE%D0%BB%20%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%81%D1%8F%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%BE%20%D0%B7%D0%B0%2015%E2%80%9330%20%D1%81%D0%B5%D0%BA%D1%83%D0%BD%D0%B4.) | Поднять общую ставку на улице до 40 |
+| [**⬆️ Рейз до 60**](https://github.com/ArchBWT/ArchBWT/issues/new?title=poker%3Ah7%3At0%3Araise60&body=%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%BD%D0%B0%D0%B6%D0%BC%D0%B8%20%2A%2ACreate%2A%2A%20%28%D0%B8%D0%BB%D0%B8%20%2A%2ASubmit%20new%20issue%2A%2A%29%20%E2%80%94%20%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B8%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B5%20%D0%BD%D1%83%D0%B6%D0%BD%D0%BE%21%0A%0A%3E%20%D0%A5%D0%BE%D0%B4%3A%20%60poker%3Ah7%3At0%3Araise60%60%20%28%D0%9F%D0%BE%D0%B4%D0%BD%D1%8F%D1%82%D1%8C%20%D0%BE%D0%B1%D1%89%D1%83%D1%8E%20%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D1%83%20%D0%BD%D0%B0%20%D1%83%D0%BB%D0%B8%D1%86%D0%B5%20%D0%B4%D0%BE%2060%29%0A%3E%20%D0%A1%D1%82%D0%BE%D0%BB%20%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%81%D1%8F%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%BE%20%D0%B7%D0%B0%2015%E2%80%9330%20%D1%81%D0%B5%D0%BA%D1%83%D0%BD%D0%B4.) | Поднять общую ставку на улице до 60 |
+| [**🔥 Олл-ин (570)**](https://github.com/ArchBWT/ArchBWT/issues/new?title=poker%3Ah7%3At0%3Aallin&body=%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%BD%D0%B0%D0%B6%D0%BC%D0%B8%20%2A%2ACreate%2A%2A%20%28%D0%B8%D0%BB%D0%B8%20%2A%2ASubmit%20new%20issue%2A%2A%29%20%E2%80%94%20%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B8%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B5%20%D0%BD%D1%83%D0%B6%D0%BD%D0%BE%21%0A%0A%3E%20%D0%A5%D0%BE%D0%B4%3A%20%60poker%3Ah7%3At0%3Aallin%60%20%28%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B2%D1%81%D0%B5%20%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%88%D0%B8%D0%B5%D1%81%D1%8F%20570%20%D1%84%D0%B8%D1%88%D0%B5%D0%BA%29%0A%3E%20%D0%A1%D1%82%D0%BE%D0%BB%20%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%81%D1%8F%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%BE%20%D0%B7%D0%B0%2015%E2%80%9330%20%D1%81%D0%B5%D0%BA%D1%83%D0%BD%D0%B4.) | Поставить все оставшиеся 570 фишек |
+| [**🏳️ Фолд**](https://github.com/ArchBWT/ArchBWT/issues/new?title=poker%3Ah7%3At0%3Afold&body=%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%BD%D0%B0%D0%B6%D0%BC%D0%B8%20%2A%2ACreate%2A%2A%20%28%D0%B8%D0%BB%D0%B8%20%2A%2ASubmit%20new%20issue%2A%2A%29%20%E2%80%94%20%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B8%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B5%20%D0%BD%D1%83%D0%B6%D0%BD%D0%BE%21%0A%0A%3E%20%D0%A5%D0%BE%D0%B4%3A%20%60poker%3Ah7%3At0%3Afold%60%20%28%D0%A1%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C%20%D0%BA%D0%B0%D1%80%D1%82%D1%8B%20%D0%B8%20%D0%BE%D1%82%D0%B4%D0%B0%D1%82%D1%8C%20%D0%B1%D0%B0%D0%BD%D0%BA%20%D0%BA%D1%80%D1%83%D0%BF%D1%8C%D0%B5%29%0A%3E%20%D0%A1%D1%82%D0%BE%D0%BB%20%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%81%D1%8F%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%BE%20%D0%B7%D0%B0%2015%E2%80%9330%20%D1%81%D0%B5%D0%BA%D1%83%D0%BD%D0%B4.) | Сбросить карты и отдать банк крупье |
 
 ---
 
 <details open>
-<summary><b>📋 Хроника раздачи #6</b></summary>
+<summary><b>📋 Хроника раздачи #7</b></summary>
 
 | Время | Участник | Улица | Действие | Issue |
 | :---: | :--- | :---: | :--- | :---: |
-| 2026-12-17 23:05 UTC | 🃏 *Шоудаун* | `Шоудаун` | Гости корпы победили: Пара королей против Пара троек (банк: 120). | — |
-| 2026-12-17 23:05 UTC | 🤖 **Крупье TalArc** | `Ривер` | сказал чек. | — |
-| 2026-12-17 23:05 UTC | <img src="https://github.com/ArchBWT.png?size=16" width="16" alt="" /> **[ArchBWT](https://github.com/ArchBWT)** | `Ривер` | сказал чек. | [#26](https://github.com/ArchBWT/ArchBWT/issues/26) |
-| 2026-12-17 23:05 UTC | 🃏 *Ривер* | `Ривер` | Ривер: Ks. | — |
-| 2026-12-17 23:05 UTC | 🤖 **Крупье TalArc** | `Тёрн` | сказал чек. | — |
-| 2026-12-17 23:05 UTC | <img src="https://github.com/ArchBWT.png?size=16" width="16" alt="" /> **[ArchBWT](https://github.com/ArchBWT)** | `Тёрн` | сказал чек. | [#25](https://github.com/ArchBWT/ArchBWT/issues/25) |
-| 2026-12-10 14:56 UTC | 🃏 *Тёрн* | `Тёрн` | Тёрн: 7c. | — |
-| 2026-12-10 14:56 UTC | 🤖 **Крупье TalArc** | `Флоп` | заколлировал 40. | — |
-| 2026-12-10 14:56 UTC | <img src="https://github.com/ArchBWT.png?size=16" width="16" alt="" /> **[ArchBWT](https://github.com/ArchBWT)** | `Флоп` | поставил 40. | [#24](https://github.com/ArchBWT/ArchBWT/issues/24) |
-| 2026-12-10 14:38 UTC | 🃏 *Флоп* | `Флоп` | Флоп: Jc 8d Ac. | — |
-| 2026-12-10 14:38 UTC | <img src="https://github.com/removespread.png?size=16" width="16" alt="" /> **[removespread](https://github.com/removespread)** | `Префлоп` | сказал чек. | [#23](https://github.com/ArchBWT/ArchBWT/issues/23) |
-| 2026-12-10 03:41 UTC | 🤖 **Крупье TalArc** | `Префлоп` | заколлировал 10. | — |
-| 2026-12-10 03:41 UTC | 🃏 *Раздача* | `Префлоп` | Раздача #6. Крупье TalArc ставит SB 10, Гости корпы ставят BB 20. | — |
+| 2026-12-17 23:43 UTC | 🃏 *Раздача* | `Префлоп` | Раздача #7. Гости корпы ставят SB 10, Крупье TalArc ставит BB 20. | — |
 
 </details>
 
@@ -42,7 +34,7 @@
 
 | Место | Игрок | Ходов | Побед | Фишек |
 | :---: | :--- | :---: | :---: | :---: |
-| 1 | <img src="https://github.com/ArchBWT.png?size=16" width="16" alt="" /> **[ArchBWT](https://github.com/ArchBWT)** | 21 | 4 | 2020 |
+| 1 | <img src="https://github.com/ArchBWT.png?size=16" width="16" alt="" /> **[ArchBWT](https://github.com/ArchBWT)** | 22 | 4 | 2020 |
 | 2 | <img src="https://github.com/FreedomCrue.png?size=16" width="16" alt="" /> **[FreedomCrue](https://github.com/FreedomCrue)** | 2 | 0 | 0 |
 | 3 | <img src="https://github.com/removespread.png?size=16" width="16" alt="" /> **[removespread](https://github.com/removespread)** | 1 | 0 | 0 |
 
@@ -68,9 +60,12 @@
 
 Карты крупье и оставшаяся колода зашифрованы в `games/state.json` ключом `POKER_SECRET` из GitHub Actions Secrets — подсмотреть их до вскрытия невозможно.
 
-- **SHA-256 хэш раздачи #6:** `bf5cc085e1d2db6ac6de2dc4681895a50111f023f9b099ecbf60b75f5679c0fd`
-- **Вскрытые карты крупье:** `3c,3d`
-- **Раскрытая соль (salt):** `9c42e7797bbc2e421e3ad47c19994863`
-- **Проверить локально:** `printf '%s' '3c,3d|9c42e7797bbc2e421e3ad47c19994863' | sha256sum`
+- **SHA-256 хэш раздачи #7:** `6a44a6099ee89602fc799ebae3fce5ecf921aecee89e416ce9897acc35f26361`
+- *Карты крупье и соль автоматически раскрываются, когда раздача доходит до шоудауна.*
+
+**Последний шоудаун (М#1 Р#6):**
+- Хэш: `bf5cc085e1d2db6ac6de2dc4681895a50111f023f9b099ecbf60b75f5679c0fd`
+- Карты: `3c,3d` | Соль: `9c42e7797bbc2e421e3ad47c19994863`
+- Проверка: `printf '%s' '3c,3d|9c42e7797bbc2e421e3ad47c19994863' | sha256sum`
 
 </details>
