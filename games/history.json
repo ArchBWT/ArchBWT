@@ -2,6 +2,19 @@
   "recent_hands": [
     {
       "match_id": 1,
+      "hand_id": 7,
+      "winner": "player",
+      "pot": 160,
+      "reason": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u0431\u0440\u043e\u0441\u0438\u043b \u043a\u0430\u0440\u0442\u044b",
+      "finished_by": "ArchBWT",
+      "issue_number": 30,
+      "time": "2026-12-17 23:55 UTC",
+      "dealer_cards": null,
+      "fair_salt": null,
+      "fair_commit": "6a44a6099ee89602fc799ebae3fce5ecf921aecee89e416ce9897acc35f26361"
+    },
+    {
+      "match_id": 1,
       "hand_id": 6,
       "winner": "player",
       "pot": 120,
@@ -97,9 +110,9 @@
   "matches": [],
   "leaderboard": {
     "ArchBWT": {
-      "moves": 24,
-      "hands_won": 4,
-      "chips_won": 2020
+      "moves": 25,
+      "hands_won": 5,
+      "chips_won": 2180
     },
     "FreedomCrue": {
       "moves": 2,

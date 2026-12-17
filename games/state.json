@@ -1,20 +1,20 @@
 {
   "match_id": 1,
   "hand_id": 7,
-  "turn_id": 2,
-  "move_seq": 28,
-  "status": "playing",
+  "turn_id": 3,
+  "move_seq": 29,
+  "status": "hand_over",
   "street": "turn",
   "button": "player",
-  "player_stack": 540,
+  "player_stack": 620,
   "bot_stack": 1380,
-  "pot": 80,
-  "player_bet": 0,
+  "pot": 160,
+  "player_bet": 80,
   "bot_bet": 0,
-  "street_raises": 0,
-  "min_raise": 20,
+  "street_raises": 1,
+  "min_raise": 80,
   "bb_option_pending": false,
-  "street_first_checked": true,
+  "street_first_checked": false,
   "player_cards": [
     "3c",
     "Jd"
@@ -29,8 +29,14 @@
   "fair_commit": "6a44a6099ee89602fc799ebae3fce5ecf921aecee89e416ce9897acc35f26361",
   "fair_salt_revealed": null,
   "secret_blob": "B79hOSjQ2JV64YLHMTujjs5W3z8tH0yji94rKH2dxIfPzsWmxj7o2Qu3BDZGim9YqlHuKzKBK9em2gRozcr4nqzwusdXcw0J/ocM9O3utFmbr4RwxQ2EOKJp7F5F/t1PbjzCEEjrWJXUEeeXjFOyfgFHLImYF1LQZguFlZTxX/JbMwvH0SlqK9P+oHmhZL2Y4W3Ydw02ViA1uYuLAP0KL2oq9zWJdGy4ozt1tpJELSmpqHcMuLKYs/maCSPgLif7lFbuHWdmu9lLkUNGYsTF6mv7G7d3rLXkzFj3c52PS1G1+fR3r5EbV6pXFvJbpzxqMNvoHFZZt1MZIrftYVrbxTK6yCohULSh6ZQG+qgT5E3r2RITcGlnf/eqkvH4gtcYdo2ZY60/n7NQOXpx22RMrE+BSYcnyjPrdFAqLvM52azL09mjwVcliptiqXYney5246uHoQYuM4O03kY=",
-  "last_result": null,
-  "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u043a\u0430\u0437\u0430\u043b \u0447\u0435\u043a",
+  "last_result": {
+    "winner": "player",
+    "amount": 160,
+    "reason": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u0431\u0440\u043e\u0441\u0438\u043b \u043a\u0430\u0440\u0442\u044b",
+    "player_hand_name": null,
+    "bot_hand_name": null
+  },
+  "last_bot_action": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc \u0441\u0431\u0440\u043e\u0441\u0438\u043b \u043a\u0430\u0440\u0442\u044b",
   "hand_log": [
     {
       "time": "2026-12-17 23:43 UTC",
@@ -94,6 +100,22 @@
       "actor_type": "bot",
       "street": "turn",
       "text": "\u0441\u043a\u0430\u0437\u0430\u043b \u0447\u0435\u043a.",
+      "issue_number": null
+    },
+    {
+      "time": "2026-12-17 23:55 UTC",
+      "actor": "ArchBWT",
+      "actor_type": "player",
+      "street": "turn",
+      "text": "\u043f\u043e\u0441\u0442\u0430\u0432\u0438\u043b 80.",
+      "issue_number": 30
+    },
+    {
+      "time": "2026-12-17 23:55 UTC",
+      "actor": "\u041a\u0440\u0443\u043f\u044c\u0435 TalArc",
+      "actor_type": "bot",
+      "street": "turn",
+      "text": "\u0441\u0431\u0440\u043e\u0441\u0438\u043b \u043a\u0430\u0440\u0442\u044b.",
       "issue_number": null
     }
   ]
