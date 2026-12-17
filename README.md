@@ -30,7 +30,7 @@
 </details>
 
 <details>
-<summary><b>🏆 Завсегдатаи корпы TalArc (3 игроков)</b></summary>
+<summary><b>🏆 MVP TalArc (3 игроков)</b></summary>
 
 | Место | Игрок | Ходов | Побед | Фишек |
 | :---: | :--- | :---: | :---: | :---: |

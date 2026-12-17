@@ -148,7 +148,7 @@ def render_readme(
     lines.extend(
         [
             "<details>",
-            f"<summary><b>🏆 Завсегдатаи корпы TalArc ({len(lb)} игроков)</b></summary>",
+            f"<summary><b>🏆 MVP TalArc ({len(lb)} игроков)</b></summary>",
             "",
         ]
     )
